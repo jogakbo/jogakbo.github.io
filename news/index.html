@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>소식 · 조각보</title>
+<meta name="description" content="조각보와 부품들의 새 버전, 바뀐 점, 공개 소식.">
+<meta property="og:title" content="소식 · 조각보">
+<meta property="og:description" content="조각보와 부품들의 새 버전, 바뀐 점, 공개 소식.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jogakbo.github.io/news/">
+<meta property="og:image" content="https://jogakbo.github.io/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jogakbo.github.io/news/">
+<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=IBM+Plex+Sans+KR:wght@400;500;600&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="wrap top">
+  <a class="name" href="/"><svg viewBox="40 34 432 432" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="56" stroke-linecap="round" stroke-linejoin="round" d="M 176 104 C 206 142 262 162 322 178 C 394 198 422 232 420 306 C 418 396 372 424 250 422 C 132 420 90 388 94 296 C 98 222 130 196 196 176 C 262 156 318 126 348 78"/></svg>조각보</a>
+  <nav aria-label="사이트 메뉴"><a href="/guide/">시작하기</a><a href="/examples/">활용 예시</a><a href="/research/">연구</a><a href="/news/" aria-current="page">소식</a><a href="/contact/">문의</a><a href="https://github.com/jogakbo">GitHub</a></nav>
+</header>
+<main id="main">
+<div class="wrap narrow page-head">
+  <p class="kicker">NEWS</p>
+  <h1>소식</h1>
+  <p>조각보와 부품들의 새 버전, 바뀐 점, 공개 소식을 최신순으로 적습니다.</p>
+  <ul class="toc"><li><a href="#versions">버전</a></li><li><a href="#log">지난 소식</a></li></ul>
+</div>
+
+<div class="wrap narrow prose" style="padding-block:40px">
+  <h2 id="versions">지금 버전</h2>
+  <table>
+    <tr><th>부품</th><th>버전</th><th>상태</th></tr>
+    <tr><td><a href="https://github.com/jogakbo/brainforge-mcp">brainforge-mcp</a></td><td>0.2.1</td><td>공개 · <a href="https://pypi.org/project/brainforge-mcp/">PyPI</a></td></tr>
+    <tr><td>보보 · 스튜디오 · 지식 위키</td><td>—</td><td>개인용으로 다듬는 중, 설치판 준비 중</td></tr>
+    <tr><td>연구 1호 (한국어 토큰 비용)</td><td>초안 v1</td><td>저자 검토 후 공개 예정</td></tr>
+  </table>
+
+  <h2 id="log">지난 소식</h2>
+  <ol class="timeline">
+    <li><time datetime="2026-12-06">2026-12-06</time><h3>홈페이지와 소개 페이지 새 단장 <span class="label site">사이트</span></h3>
+      <p>처음 쓰는 분의 눈으로 다시 썼습니다. 시작하기, 활용 예시, 연구, 소식, 문의, 약관 페이지를 열었고, GitHub 저장소마다 조각보의 어느 부품인지 설명을 달았습니다. 공용 연락처 jogakbo.dev@gmail.com을 열었습니다.</p></li>
+    <li><time datetime="2026-12-06">2026-12-06</time><h3>brainforge-mcp 0.2.0 · 0.2.1 <span class="label release">릴리스</span></h3>
+      <ul>
+        <li>새 도구 6개: 위키 검색(<code>search_wiki</code>), 쪽 읽기(<code>read_page</code>), 인용 확인(<code>cite_check</code>), 위키 점검(<code>lint_wiki</code>), 링크 제안(<code>suggest_links</code>), 자료 확인(<code>ingest</code>). 도구는 모두 11개입니다.</li>
+        <li>조회 도구가 파일을 쓰지 않게 고쳤습니다. 파일을 쓰는 도구는 <code>rebuild_graph</code> 하나입니다.</li>
+        <li>GitHub Actions에서 바로 PyPI로 배포합니다(토큰 없는 Trusted Publishing).</li>
+        <li>0.2.1은 연락처만 바꾼 판입니다.</li>
+      </ul></li>
+    <li><time datetime="2026-12-05">2026-12-05</time><h3>지식 도구 규격 v1 <span class="label">조각보</span></h3>
+      <p>보보와 스튜디오가 같은 지식 도구로 위키를 찾도록 규격을 정했습니다. 어디서 물어도 같은 근거와 같은 출처 줄 위치가 나옵니다.</p></li>
+    <li><time datetime="2026-12-04">2026-12-04</time><h3>모델 고르기와 근거 구조 <span class="label">조각보</span></h3>
+      <p>제공자를 먼저 고르고 그 안에서 모델을 고르는 방식으로 바꿨습니다. 무료 클라우드를 먼저 쓰고, 근거가 부족하면 엄격히 멈추도록 했습니다.</p></li>
+    <li><time datetime="2026-12-03">2026-12-03</time><h3>이름을 조각보로 <span class="label">조각보</span></h3>
+      <p>흩어져 있던 저장소를 GitHub 조직 <a href="https://github.com/jogakbo">jogakbo</a>로 모으고, 비서의 이름을 보보로 정했습니다. 캐릭터와 로고도 이날 정했습니다.</p></li>
+    <li><time datetime="2026-11-27">2026-11-27</time><h3>에이전트 코드 실행 격리 <span class="label research">연구</span></h3>
+      <p>에이전트가 쓰고 실행하는 코드를 운영체제 수준의 격리 상자 안에서만 돌게 했습니다.</p></li>
+  </ol>
+</div>
+</main>
+<footer><div class="wrap">
+  <div class="foot">
+    <div><a class="name" href="/" style="color:var(--ink)"><svg viewBox="40 34 432 432" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="56" stroke-linecap="round" stroke-linejoin="round" d="M 176 104 C 206 142 262 162 322 178 C 394 198 422 232 420 306 C 418 396 372 424 250 422 C 132 420 90 388 94 296 C 98 222 130 196 196 176 C 262 156 318 126 348 78"/></svg>조각보</a>
+      <p style="margin-top:10px">작은 조각을 이어 하나의 쓸모를 만듭니다.<br>Jogakbo is a personal AI team that runs on your own PC.</p></div>
+    <div><b>알아보기</b><ul><li><a href="/guide/">시작하기</a></li><li><a href="/examples/">활용 예시</a></li><li><a href="/research/">연구</a></li></ul></div>
+    <div><b>소식과 문의</b><ul><li><a href="/news/">소식</a></li><li><a href="/contact/">문의</a></li><li><a href="mailto:jogakbo.dev@gmail.com">jogakbo.dev@gmail.com</a></li></ul></div>
+    <div><b>코드</b><ul><li><a href="https://github.com/jogakbo">GitHub 조직</a></li><li><a href="https://github.com/jogakbo/brainforge-mcp">brainforge-mcp</a></li><li><a href="https://pypi.org/project/brainforge-mcp/">PyPI</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 조각보 Jogakbo</span><span><a href="/terms/">이용 약관과 개인정보</a> · 공개한 코드는 MIT 라이선스</span></div>
+</div></footer>
+</body>
+</html>
