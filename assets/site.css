@@ -266,3 +266,34 @@ footer { margin-top: 40px; border-top: 1px solid var(--seam); color: var(--soft)
   #promise { grid-template-columns: 1fr }
   #promise .promise li { grid-template-columns: 1fr }
 }
+
+/* 2026-12-08 첫 화면 개편 — 설치판 공개. 받기 단추를 첫 화면에, 사랑방 예시 화면, 처음이세요?, 끝의 받기 띠 */
+.facts { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 18px; list-style: none; font-size: 15px; color: var(--soft) }
+.facts li { display: flex; align-items: center; gap: 8px }
+.facts li::before { content: ""; width: 7px; height: 7px; background: var(--jjok) }
+.facts li:nth-child(2)::before { background: var(--p-yeondu) } .facts li:nth-child(3)::before { background: var(--p-chija) }
+
+#playground { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px 64px; align-items: center }
+.pg-points { list-style: none; margin-top: 24px }
+.pg-points li { padding-block: 12px; border-top: 1px solid var(--seam) }
+.pg-points li:last-child { border-bottom: 1px solid var(--seam) }
+.pg-points b { display: block; font-weight: 600 }
+.pg-points span { color: var(--soft); font-size: 15.5px }
+.room { margin: 0; background: var(--sheet); border: 1px solid var(--seam); border-radius: 6px; padding: 0 0 14px; font-size: 15.5px; line-height: 1.65 }
+.room-h { display: flex; justify-content: space-between; align-items: baseline; padding: 12px 18px; border-bottom: 1px solid var(--seam); font-weight: 600 }
+.room-h small { font-weight: 400; color: var(--soft); font-size: 13px }
+.msg { padding: 12px 18px 0 }
+.msg p { margin: 0 }
+.msg.me p { margin-left: auto; max-width: 85%; background: var(--jjok); color: var(--jjok-ink); padding: 10px 14px; border-radius: 4px }
+.who { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 14.5px; margin-bottom: 2px }
+.who small { font: 400 12.5px var(--mono); color: var(--soft) }
+.dot { width: 10px; height: 10px } .dot.a { background: var(--p-hong) } .dot.b { background: var(--p-yeondu) }
+.check { margin-top: 6px !important; padding: 6px 10px; font-size: 13.5px; border-left: 3px solid var(--p-hong); background: var(--paper) }
+.room figcaption { padding: 14px 18px 0; font-size: 13px; color: var(--soft) }
+
+#faq .faq { margin-top: 24px; max-width: 52em }
+.cta { background: var(--jjok); color: var(--jjok-ink); padding-block: clamp(44px, 6vw, 72px) }
+.cta p { margin-top: 12px; max-width: 36em; opacity: .9 }
+.cta .btn { background: var(--jjok-ink); color: var(--jjok) }
+.cta .btn.ghost { background: transparent; color: var(--jjok-ink); box-shadow: inset 0 0 0 1px var(--jjok-ink) }
+@media (max-width: 860px) { #playground { grid-template-columns: 1fr } }
