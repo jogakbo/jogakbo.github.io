@@ -1,25 +1,25 @@
 /* 조각보 사이트 공통 스타일. 고친 뒤 python build.py
  *
  * 2026-12-07 다시 짬 — 한지·먹·쪽빛.
- *   바탕은 서늘한 한지색, 글자는 먹, 주색은 쪽빛 하나. 오방색 계열(홍·치자·연두·분홍)은
+ *   바탕은 따뜻한 한지색(사장님: 서늘한 판보다 따뜻한 쪽이 안정감 있다, 12-07), 글자는 먹, 주색은 쪽빛 하나. 오방색 계열(홍·치자·연두·분홍)은
  *   조각보 무늬(.quilt, .swatch) 안에서만 쓴다. 화려함은 첫 화면의 조각보 한 곳에 모은다.
  *   피한 것: 크림+세리프+테라코타, 카드 상자 남발, 색 막대 장식, ALL-CAPS 머리표, 화살표 링크,
  *   모든 것에 같은 둥근 모서리와 그림자. 글꼴은 IBM Plex Sans KR 하나(굵기로 위계).
  */
 :root {
-  --paper: #f5f4f0; --sheet: #fcfcfa; --ink: #1d2024; --soft: #565c63; --seam: #dad7cf;
-  --jjok: #2b4c7e; --jjok-ink: #f5f4f0; --link: #25467a;
+  --paper: #faf4eb; --sheet: #fffdf8; --ink: #2e211d; --soft: #67574f; --seam: #e3d4c1;
+  --jjok: #2b4c7e; --jjok-ink: #fffdf8; --link: #27508a;
   /* 조각 — 무늬 안에서만 */
-  --p-jjok: #2b4c7e; --p-hong: #a8423a; --p-chija: #d4a03c; --p-yeondu: #8ea35b;
-  --p-bunhong: #d59ba3; --p-meok: #2e3136; --p-hanji: #e9e5da;
-  --on-dark: #f5f4f0; --on-light: #1d2024;
+  --p-jjok: #34588c; --p-hong: #b9564b; --p-chija: #e2b25a; --p-yeondu: #9db374;
+  --p-bunhong: #e4a9ac; --p-meok: #3b302c; --p-hanji: #f1e5d3;
+  --on-dark: #fffdf8; --on-light: #2e211d;
   --body: "IBM Plex Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
   --mono: "IBM Plex Mono", Consolas, monospace;
   --gutter: clamp(20px, 4vw, 56px);
 }
 @media (prefers-color-scheme: dark) { :root {
-  --paper: #16181b; --sheet: #1e2125; --ink: #e9e7e1; --soft: #a6abb2; --seam: #33373d;
-  --jjok: #8fb0e0; --jjok-ink: #16181b; --link: #8fb0e0; --p-hanji: #d9d4c7; color-scheme: dark } }
+  --paper: #211b19; --sheet: #2b2422; --ink: #f5e9de; --soft: #c2afa3; --seam: #473b36;
+  --jjok: #8fb0dc; --jjok-ink: #211b19; --link: #8fb0dc; --p-hanji: #e9dccb; color-scheme: dark } }
 
 * { box-sizing: border-box }
 html { scroll-padding-top: 20px }
@@ -148,12 +148,6 @@ details + details { margin-top: 0 !important }
 summary { cursor: pointer; font-weight: 600 }
 details p { margin-top: 8px; color: var(--soft) }
 
-.chat { margin-top: 16px; display: flex; flex-direction: column; gap: 8px; max-width: 640px }
-.chat p { margin: 0; padding: 10px 14px; border-radius: 12px; max-width: 88%; font-size: 16px }
-.chat .me { align-self: flex-end; background: var(--jjok); color: var(--jjok-ink); border-bottom-right-radius: 3px }
-.chat .ai { align-self: flex-start; background: var(--sheet); border: 1px solid var(--seam); border-bottom-left-radius: 3px }
-.chat .ai b { display: block; font-size: 13px; color: var(--soft) }
-
 .timeline { list-style: none; margin-top: 24px; border-left: 1px solid var(--seam) }
 .timeline li { position: relative; padding: 0 0 30px 26px }
 .timeline li::before { content: ""; position: absolute; left: -5px; top: 10px; width: 9px; height: 9px; background: var(--jjok) }
@@ -165,6 +159,64 @@ details p { margin-top: 8px; color: var(--soft) }
   color: var(--on-light); background: var(--p-chija) }
 .label.release { background: var(--p-yeondu) } .label.research { background: var(--p-bunhong) }
 .label.site { background: var(--p-jjok); color: var(--on-dark) }
+
+
+/* 결과물 견본 — 한지 한 장에 실제 산출물 모양을 옮기고, 여백에 읽는 법을 단다 */
+.specimen { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 32px 56px; margin-top: 34px; align-items: start }
+.sheet { background: var(--sheet); box-shadow: 0 0 0 1px var(--seam); padding: clamp(20px, 3vw, 36px); font-size: 16px }
+.sheet-h { display: flex; justify-content: space-between; gap: 12px; font-size: 13.5px; color: var(--soft);
+  padding-bottom: 12px; margin-bottom: 16px; border-bottom: 1px solid var(--seam) }
+.sheet h3 { font-size: 21px; margin-bottom: 10px }
+.sheet p + p { margin-top: 10px }
+.sheet sup { font-size: 12px; font-weight: 600; color: var(--link); margin-left: 1px }
+.sheet .unk { background: var(--p-hanji); box-shadow: inset 0 -2px 0 var(--p-chija); padding: 0 3px }
+.sheet ol.src { margin-top: 18px; padding: 12px 0 0 1.4em; border-top: 1px solid var(--seam); font-size: 14px; color: var(--soft) }
+.sheet ol.src li + li { margin-top: 2px }
+.notes { list-style: none }
+.notes li { display: grid; grid-template-columns: 30px minmax(0, 1fr); padding-block: 14px; border-top: 1px solid var(--seam) }
+.notes li:last-child { border-bottom: 1px solid var(--seam) }
+.notes li::before { content: ""; width: 10px; height: 10px; margin-top: 8px; background: var(--jjok) }
+.notes li:nth-child(2)::before { background: var(--p-chija) } .notes li:nth-child(3)::before { background: var(--p-hong) } .notes li:nth-child(4)::before { background: var(--p-yeondu) }
+.notes b { display: block; font-weight: 600 }
+.notes span { color: var(--soft); font-size: 15.5px }
+
+/* 하루 — 실제로 도는 일정. 왼쪽 시각, 오른쪽 일 */
+.day { list-style: none; margin-top: 30px; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0 }
+.day li { padding: 16px 20px 18px 0; border-top: 2px solid var(--ink) }
+.day li:nth-child(4n+2) { border-top-color: var(--p-jjok) } .day li:nth-child(4n+3) { border-top-color: var(--p-chija) }
+.day li:nth-child(4n+4) { border-top-color: var(--p-hong) }
+.day time { display: block; font-size: 22px; font-weight: 600; letter-spacing: -0.02em; font-variant-numeric: tabular-nums }
+.day b { display: block; margin-top: 4px; font-weight: 600 }
+.day span { display: block; margin-top: 2px; color: var(--soft); font-size: 15px }
+
+/* 잰 것 — 숫자 타일 대신 문장 속 숫자 */
+.measured { list-style: none; margin-top: 26px; max-width: 58em }
+.measured li { padding-block: 14px; border-top: 1px solid var(--seam); font-size: 17px }
+.measured li:last-child { border-bottom: 1px solid var(--seam) }
+.measured strong { font-weight: 700; color: var(--jjok); font-variant-numeric: tabular-nums }
+.measured small { display: block; margin-top: 2px; font-size: 14px; color: var(--soft) }
+
+/* 활용 예시 — 왼쪽은 하는 일과 받는 것, 오른쪽은 주고받은 말(대본처럼). 말풍선을 쓰지 않는다 */
+.case { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 28px 56px; padding-block: 48px; border-top: 1px solid var(--seam) }
+.case:first-of-type { border-top: 0; padding-top: 36px }
+.case h2 { font-size: clamp(24px, 3vw, 30px) }
+.case .sit { margin-top: 10px; color: var(--soft) }
+.case dl { margin-top: 20px }
+.case dt { font-weight: 600; margin-top: 16px }
+.case dd { margin: 4px 0 0; color: var(--soft); font-size: 16px }
+.case dd ol { padding-left: 1.2em } .case dd li + li { margin-top: 4px }
+.slip { margin: 0; align-self: start; background: var(--sheet); box-shadow: 0 0 0 1px var(--seam); border-top: 4px solid var(--p-jjok); padding: 18px 22px 20px; font-size: 15.5px }
+.slip.c2 { border-top-color: var(--p-chija) } .slip.c3 { border-top-color: var(--p-yeondu) } .slip.c4 { border-top-color: var(--p-hong) }
+.slip figcaption { font-size: 13px; color: var(--soft); margin-bottom: 10px }
+.slip dl { display: grid; grid-template-columns: 3.2em minmax(0, 1fr); gap: 10px 12px; margin: 0 }
+.slip dt { font-weight: 600; font-size: 14px; color: var(--soft); margin: 0; padding-top: 1px }
+.slip dt.bobo { color: var(--jjok) }
+.slip dd { margin: 0; color: var(--ink) }
+.out { margin-top: 18px; font-size: 14.5px; border-collapse: collapse; width: 100% }
+.out th, .out td { border-bottom: 1px solid var(--seam); padding: 7px 10px 7px 0; text-align: left; vertical-align: top }
+.out th { font-weight: 600 }
+.out .unk { color: var(--soft); font-style: normal; background: var(--p-hanji); padding: 0 4px }
+.out sup { color: var(--link); font-weight: 600 }
 
 /* 바닥글 */
 footer { margin-top: 40px; border-top: 1px solid var(--seam); color: var(--soft); font-size: 15px }
@@ -183,7 +235,7 @@ footer { margin-top: 40px; border-top: 1px solid var(--seam); color: var(--soft)
   .quilt { justify-self: stretch; max-width: none; aspect-ratio: auto; grid-template-rows: repeat(6, 64px) }
   .q-bobo img { width: 56%; max-width: 160px }
   .steps { grid-template-columns: 1fr 1fr }
-  .promise, .split { grid-template-columns: 1fr }
+  .promise, .split, .specimen, .case { grid-template-columns: 1fr }
   .parts li { grid-template-columns: 22px minmax(0, 1fr) auto }
   .parts li p { grid-column: 2 / -1 }
   .foot { grid-template-columns: 1fr 1fr }
@@ -191,4 +243,15 @@ footer { margin-top: 40px; border-top: 1px solid var(--seam); color: var(--soft)
 @media (max-width: 520px) {
   .jobs, .steps { grid-template-columns: 1fr }
   .quilt small { display: none }
+}
+
+/* 약속 — 위 구역들과 같은 등분 열이 이어지지 않게, 제목 왼쪽·목록 오른쪽 */
+#promise { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 20px 56px; align-items: start }
+#promise .promise { grid-template-columns: 1fr; gap: 0; margin-top: 0 }
+#promise .promise li { display: grid; grid-template-columns: minmax(0, 15em) minmax(0, 1fr); gap: 4px 28px; padding-block: 16px; border-top: 1px solid var(--seam) }
+#promise .promise li:last-child { border-bottom: 1px solid var(--seam) }
+#promise .promise b { margin: 0; font-size: 18px }
+@media (max-width: 860px) {
+  #promise { grid-template-columns: 1fr }
+  #promise .promise li { grid-template-columns: 1fr }
 }

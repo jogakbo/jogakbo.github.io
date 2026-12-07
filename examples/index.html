@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>활용 예시 | 조각보</title>
-<meta name="description" content="연구 정리, 자료 비교, 개인 비서, 글 초안, 민감한 자료. 조각보로 일을 맡기는 장면들.">
+<meta name="description" content="연구 정리, 자료 비교, 개인 비서, 여럿이 검토하기, 민감한 자료. 조각보로 일을 맡기는 장면과 받는 결과물.">
 <meta property="og:title" content="활용 예시 | 조각보">
-<meta property="og:description" content="연구 정리, 자료 비교, 개인 비서, 글 초안, 민감한 자료. 조각보로 일을 맡기는 장면들.">
+<meta property="og:description" content="연구 정리, 자료 비교, 개인 비서, 여럿이 검토하기, 민감한 자료. 조각보로 일을 맡기는 장면과 받는 결과물.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jogakbo.github.io/examples/">
 <meta property="og:image" content="https://jogakbo.github.io/img/og.png">
@@ -23,57 +23,142 @@
   <nav aria-label="사이트 메뉴"><a href="/guide/">시작하기</a><a href="/examples/" aria-current="page">활용 예시</a><a href="/research/">연구</a><a href="/news/">소식</a><a href="/contact/">문의</a><a href="https://github.com/jogakbo">GitHub</a></nav>
 </header>
 <main id="main">
-<div class="wrap narrow page-head">
+<div class="wrap page-head">
   <h1>활용 예시</h1>
-  <p>조각보에 일을 맡기는 장면들입니다. 대화는 흐름을 보여 드리려고 줄여 쓴 예시이며, 실제 답에는 근거 번호와 출처가 함께 붙습니다.</p>
+  <p>조각보에 일을 맡기는 다섯 장면입니다. 왼쪽은 조각보가 실제로 하는 일과 받는 것, 오른쪽은 그때 주고받는 말을 줄여 옮긴 것입니다. 실제 답에는 근거 번호와 출처가 함께 붙습니다.</p>
   <ul class="toc">
     <li><a href="#research">연구 정리</a></li><li><a href="#compare">자료 조사와 비교</a></li><li><a href="#assistant">개인 비서</a></li>
-    <li><a href="#writing">글 초안</a></li><li><a href="#private">민감한 자료</a></li>
+    <li><a href="#sarangbang">여럿이 검토하기</a></li><li><a href="#private">민감한 자료</a></li>
   </ul>
 </div>
 
-<div class="wrap narrow prose" style="padding-block:40px">
-  <h2 id="research">연구 정리</h2>
-  <p>매일 새 논문이 위키에 들어옵니다. 주제를 물으면 보보가 위키를 먼저 찾아 읽고, 흐름을 근거와 함께 정리합니다.</p>
-  <div class="chat">
-    <p class="me">작은 모델 미세조정 쪽에서 요즘 흐름을 정리해 줘.</p>
-    <p class="ai"><b>보보</b>위키에서 관련 문서 6편을 찾았습니다. 크게 세 갈래로 정리했습니다. 문장마다 [1]~[6] 근거 번호를 달았고, 위키에 없는 최근 동향은 따로 표시했습니다. 보고서로 남길까요?</p>
-    <p class="me">응, 프로젝트로 남겨 줘.</p>
-    <p class="ai"><b>보보</b>학술연구부에 넘겼습니다. 초안과 검토가 끝나면 결재 목록에 올라옵니다.</p>
-  </div>
-  <p><b>얻는 것:</b> 근거 번호가 달린 보고서, 읽은 문서 목록, 위키에 없어 추가로 볼 자료 목록.</p>
+<div class="wrap">
+  <article class="case" id="research">
+    <div>
+      <h2>연구 정리</h2>
+      <p class="sit">새 논문이 매일 위키에 쌓입니다. 한 주제의 흐름을 정리하고 싶을 때 씁니다.</p>
+      <dl>
+        <dt>조각보가 하는 일</dt>
+        <dd><ol>
+          <li>보보가 위키를 먼저 찾고, 관련 문서를 읽습니다.</li>
+          <li>일이 크면 학술연구부에 프로젝트로 넘깁니다. 초안을 쓰는 에이전트와 검토하는 에이전트가 따로 있습니다.</li>
+          <li>논문 번호, 링크, 인용문이 위키에 실제로 있는지 프로그램이 대조합니다.</li>
+          <li>저장은 결재를 받은 뒤에 합니다.</li>
+        </ol></dd>
+        <dt>받는 것</dt>
+        <dd>근거 번호가 달린 보고서, 읽은 문서 목록, 위키에 없어 더 찾아볼 자료 목록. <a href="/#sample">보고서 견본 보기</a></dd>
+      </dl>
+    </div>
+    <figure class="slip">
+      <figcaption>주고받은 말 (줄임)</figcaption>
+      <dl>
+        <dt>나</dt><dd>작은 모델 미세조정 쪽 요즘 흐름을 정리해 줘.</dd>
+        <dt class="bobo">보보</dt><dd>위키에서 관련 문서 6편을 찾았습니다. 세 갈래로 나눠 문장마다 근거 번호를 달았고, 위키에 없는 최근 동향은 따로 표시했습니다. 보고서로 남길까요?</dd>
+        <dt>나</dt><dd>응, 프로젝트로.</dd>
+        <dt class="bobo">보보</dt><dd>학술연구부에 넘겼습니다. 초안과 검토가 끝나면 결재 목록에 올라옵니다.</dd>
+      </dl>
+    </figure>
+  </article>
 
-  <h2 id="compare">자료 조사와 비교</h2>
-  <p>도구나 서비스를 고를 때 씁니다. 주장마다 출처가 붙고, 출처를 찾지 못한 칸은 비워 둡니다.</p>
-  <div class="chat">
-    <p class="me">에이전트 오케스트레이션 도구 세 가지를 비교해 줘. 로컬 모델 지원이 중요해.</p>
-    <p class="ai"><b>보보</b>비교표를 만들었습니다. 각 칸에 공식 문서 주소를 달았습니다. 한 도구의 로컬 모델 지원 여부는 문서에서 확인하지 못해 "확인 안 됨"으로 두었습니다.</p>
-  </div>
-  <p><b>얻는 것:</b> 출처가 붙은 비교표, 확인되지 않은 항목 표시, 결정에 필요한 남은 질문.</p>
+  <article class="case" id="compare">
+    <div>
+      <h2>자료 조사와 비교</h2>
+      <p class="sit">도구나 서비스를 고를 때 씁니다. 홍보 문구보다 공식 문서를 근거로 삼습니다.</p>
+      <dl>
+        <dt>조각보가 하는 일</dt>
+        <dd>공식 문서와 저장소를 직접 읽고, 칸마다 주소를 답니다. 문서에서 확인하지 못한 칸은 채우지 않고 "확인 안 됨"으로 둡니다.</dd>
+        <dt>받는 것 (모양)</dt>
+        <dd>
+          <table class="out">
+            <tr><th>도구</th><th>로컬 모델</th><th>여럿이 일하기</th></tr>
+            <tr><td>도구 A</td><td>지원<sup>[1]</sup></td><td>지원<sup>[2]</sup></td></tr>
+            <tr><td>도구 B</td><td>지원<sup>[3]</sup></td><td><i class="unk">확인 안 됨</i></td></tr>
+            <tr><td>도구 C</td><td><i class="unk">확인 안 됨</i></td><td>지원<sup>[4]</sup></td></tr>
+          </table>
+        </dd>
+      </dl>
+    </div>
+    <figure class="slip c2">
+      <figcaption>주고받은 말 (줄임)</figcaption>
+      <dl>
+        <dt>나</dt><dd>에이전트 오케스트레이션 도구 셋을 비교해 줘. 로컬 모델 지원이 중요해.</dd>
+        <dt class="bobo">보보</dt><dd>비교표를 만들었습니다. 칸마다 공식 문서 주소를 달았습니다. 두 칸은 문서에서 확인하지 못해 비워 두었습니다. 직접 물어볼 질문 두 개도 적어 두었습니다.</dd>
+      </dl>
+    </figure>
+  </article>
 
-  <h2 id="assistant">개인 비서</h2>
-  <p>메신저에서 짧게 묻고 답을 받습니다. 정해진 점검은 기계가 만든 보고서를 그대로 전합니다.</p>
-  <div class="chat">
-    <p class="me">오늘 들어온 논문이랑 결재 대기 알려 줘.</p>
-    <p class="ai"><b>보보</b>오늘 새로 들어온 논문 목록과 한 줄 요약입니다. 결재 대기는 2건입니다: 보고서 저장 1건, 위키 문서 추가 1건.</p>
-    <p class="me">PC 상태도.</p>
-    <p class="ai"><b>보보</b>점검 프로그램의 결과입니다. 꺼진 서비스 없이 모두 정상입니다.</p>
-  </div>
+  <article class="case" id="assistant">
+    <div>
+      <h2>개인 비서</h2>
+      <p class="sit">대시보드를 열지 않고 메신저(텔레그램, 디스코드)로 짧게 묻습니다.</p>
+      <dl>
+        <dt>조각보가 하는 일</dt>
+        <dd>정해진 점검은 모델이 지어 쓰지 않습니다. 점검 프로그램이 만든 보고서를 보보가 그대로 전합니다. 숫자를 틀리게 옮기는 일을 막으려는 것입니다.</dd>
+        <dt>받는 것</dt>
+        <dd>오늘 들어온 논문과 한 줄 요약, 결재 대기 목록, 꺼진 서비스와 디스크, 그래픽카드 온도.</dd>
+      </dl>
+    </div>
+    <figure class="slip c3">
+      <figcaption>주고받은 말 (줄임)</figcaption>
+      <dl>
+        <dt>나</dt><dd>오늘 들어온 논문이랑 결재 대기.</dd>
+        <dt class="bobo">보보</dt><dd>새 논문 5편과 한 줄 요약입니다. 결재 대기는 2건입니다. 보고서 저장 1건, 위키 문서 추가 1건.</dd>
+        <dt>나</dt><dd>PC 상태도.</dd>
+        <dt class="bobo">보보</dt><dd>점검 프로그램 결과입니다. 꺼진 서비스 없음, 디스크 여유 53%, 그래픽카드 41°C.</dd>
+      </dl>
+    </figure>
+  </article>
 
-  <h2 id="writing">글 초안</h2>
-  <p>콘텐츠 부서가 초안을 쓰고, 다른 에이전트가 사실과 문장을 검토합니다. 마지막 손질과 공개는 사람이 합니다.</p>
-  <ol>
-    <li>"조각보 소개 글을 블로그용으로 써 줘"라고 맡깁니다.</li>
-    <li>작가 에이전트가 초안을 쓰고, 검토 에이전트가 근거 없는 주장과 어색한 문장을 표시합니다.</li>
-    <li>고친 초안이 결재 목록에 올라오면, 읽고 고친 뒤 직접 공개합니다.</li>
-  </ol>
+  <article class="case" id="sarangbang">
+    <div>
+      <h2>여럿이 검토하기 (사랑방)</h2>
+      <p class="sit">혼자 정하기 애매한 일을 성격이 다른 에이전트 둘에서 넷에게 함께 묻습니다.</p>
+      <dl>
+        <dt>조각보가 하는 일</dt>
+        <dd><ol>
+          <li>첫 답은 각자 따로 씁니다. 서로의 답을 보지 않아야 한쪽으로 쏠리지 않습니다.</li>
+          <li>그다음 한 명씩 차례로 반론하거나 보탭니다. 할 말이 없으면 넘어갑니다.</li>
+          <li>「정리」를 누르면 합의, 쟁점, 확인할 것으로 묶고, 인용이 실제 발언에 있는지 대조합니다.</li>
+        </ol></dd>
+        <dt>받는 것</dt>
+        <dd>정리 한 장. 원하면 결재를 거쳐 위키에 남깁니다.</dd>
+      </dl>
+    </div>
+    <figure class="slip c4">
+      <figcaption>주고받은 말 (줄임)</figcaption>
+      <dl>
+        <dt>나</dt><dd>주말에 혼자 하루 여행, 바다가 좋을까 산이 좋을까. 비 소식이 있어.</dd>
+        <dt class="bobo">가람</dt><dd>비가 오면 바다는 실내 갈 곳이 있는 도시 쪽이 낫습니다. 이동 시간이 짧은 곳을 먼저 보세요.</dd>
+        <dt class="bobo">나래</dt><dd>산은 비 오는 날 길이 미끄럽습니다. 저도 바다 쪽이지만 버스 간격은 확인이 필요합니다(확인 안 됨).</dd>
+        <dt class="bobo">다온</dt><dd>둘 다 날씨만 봤습니다. 혼자 가는 하루라면 돌아오는 막차 시간이 먼저입니다.</dd>
+      </dl>
+    </figure>
+  </article>
 
-  <h2 id="private">민감한 자료</h2>
-  <p>부서나 프로젝트를 <b>로컬</b>로 지정하면 그 일은 내 PC의 모델로만 처리됩니다. 개인 문서, 회사 자료처럼 밖으로 보내면 안 되는 내용에 씁니다.</p>
-  <div class="box ok">로컬로 지정한 일은 로컬 모델이 막혀도 클라우드로 넘기지 않습니다. 대신 멈추고 알려 드립니다.</div>
+  <article class="case" id="private">
+    <div>
+      <h2>민감한 자료</h2>
+      <p class="sit">개인 문서나 회사 자료처럼 밖으로 보내면 안 되는 내용에 씁니다.</p>
+      <dl>
+        <dt>조각보가 하는 일</dt>
+        <dd>부서, 프로젝트, 사랑방 에이전트를 <b>로컬</b>로 지정하면 그 일은 내 PC의 모델로만 처리합니다. 로컬 모델이 막혀도 클라우드로 넘기지 않고 멈춰서 알립니다. 사랑방은 방마다 "PC 안에서만"인지 "클라우드로 전송"인지 위에 표시합니다.</dd>
+        <dt>받는 것</dt>
+        <dd>밖으로 나가지 않는 처리. 대신 속도와 품질은 내 그래픽카드와 모델에 달립니다.</dd>
+      </dl>
+    </div>
+    <figure class="slip">
+      <figcaption>주고받은 말 (줄임)</figcaption>
+      <dl>
+        <dt>나</dt><dd>이 계약서 초안, 로컬로만 검토해 줘.</dd>
+        <dt class="bobo">보보</dt><dd>로컬 모델(gemma3 12B)로 읽겠습니다. 이 일은 PC 밖으로 나가지 않습니다. 15쪽이라 몇 분 걸립니다.</dd>
+      </dl>
+    </figure>
+  </article>
 
-  <h2>내 일에 맞게</h2>
-  <p>예시의 부서와 에이전트는 출발점입니다. 목적에 맞게 에이전트를 더하고 역할을 바꿔 쓸 수 있습니다. <a href="/guide/#team">내 팀으로 바꾸기</a>를 보세요.</p>
+  <section class="prose" style="padding-block:40px">
+    <h2>내 일에 맞게</h2>
+    <p>예시의 부서와 에이전트는 출발점입니다. 목적에 맞게 에이전트를 더하고 역할을 바꿔 쓸 수 있습니다. <a href="/guide/#team">내 팀으로 바꾸기</a>를 보세요.</p>
+  </section>
 </div>
 </main>
 <footer><div class="wrap">
