@@ -12,14 +12,14 @@ URL = "https://jogakbo.github.io/"
 
 # (원본, 나갈 경로, 메뉴 이름, 탭 제목, 설명)
 PAGES = [
-    ("index", "", None, "조각보 — 내 PC에서 돌아가는 나만의 AI 팀",
+    ("index", "", None, "조각보: 내 PC에서 돌아가는 나만의 AI 팀",
      "말로 일을 맡기면 비서 보보와 에이전트 팀이 자료를 찾아 읽고, 근거를 달아 결과를 돌려드립니다."),
-    ("guide", "guide/", "시작하기", "시작하기 · 조각보", "조각보를 처음 쓰는 분을 위한 안내: 구성, 쓰는 흐름, 모델 고르기, 결재, 지금 써 볼 수 있는 것."),
-    ("examples", "examples/", "활용 예시", "활용 예시 · 조각보", "연구 정리, 자료 비교, 개인 비서, 글 초안, 민감한 자료. 조각보로 일을 맡기는 장면들."),
-    ("research", "research/", "연구", "연구 · 조각보", "조각보를 만들며 직접 재고 공개하는 연구와 그 진행 상황."),
-    ("news", "news/", "소식", "소식 · 조각보", "조각보와 부품들의 새 버전, 바뀐 점, 공개 소식."),
-    ("contact", "contact/", "문의", "문의 · 조각보", "조각보에 질문, 오류 신고, 제안을 보내는 방법."),
-    ("terms", "terms/", None, "이용 약관과 개인정보 · 조각보", "조각보 사이트와 소프트웨어 이용 조건, 개인정보 처리 안내."),
+    ("guide", "guide/", "시작하기", "시작하기 | 조각보", "조각보를 처음 쓰는 분을 위한 안내: 구성, 쓰는 흐름, 모델 고르기, 결재, 지금 써 볼 수 있는 것."),
+    ("examples", "examples/", "활용 예시", "활용 예시 | 조각보", "연구 정리, 자료 비교, 개인 비서, 글 초안, 민감한 자료. 조각보로 일을 맡기는 장면들."),
+    ("research", "research/", "연구", "연구 | 조각보", "조각보를 만들며 직접 재고 공개하는 연구와 그 진행 상황."),
+    ("news", "news/", "소식", "소식 | 조각보", "조각보와 부품들의 새 버전, 바뀐 점, 공개 소식."),
+    ("contact", "contact/", "문의", "문의 | 조각보", "조각보에 질문, 오류 신고, 제안을 보내는 방법."),
+    ("terms", "terms/", None, "이용 약관과 개인정보 | 조각보", "조각보 사이트와 소프트웨어 이용 조건, 개인정보 처리 안내."),
 ]
 
 MARK = ('<svg viewBox="40 34 432 432" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="56" '
@@ -39,13 +39,13 @@ def nav(current: str) -> str:
 
 FOOT = f"""<footer><div class="wrap">
   <div class="foot">
-    <div><a class="name" href="/" style="color:var(--ink)">{MARK}조각보</a>
+    <div><a class="name" href="/" >{MARK}조각보</a>
       <p style="margin-top:10px">작은 조각을 이어 하나의 쓸모를 만듭니다.<br>Jogakbo is a personal AI team that runs on your own PC.</p></div>
     <div><b>알아보기</b><ul><li><a href="/guide/">시작하기</a></li><li><a href="/examples/">활용 예시</a></li><li><a href="/research/">연구</a></li></ul></div>
     <div><b>소식과 문의</b><ul><li><a href="/news/">소식</a></li><li><a href="/contact/">문의</a></li><li><a href="mailto:jogakbo.dev@gmail.com">jogakbo.dev@gmail.com</a></li></ul></div>
     <div><b>코드</b><ul><li><a href="https://github.com/jogakbo">GitHub 조직</a></li><li><a href="https://github.com/jogakbo/brainforge-mcp">brainforge-mcp</a></li><li><a href="https://pypi.org/project/brainforge-mcp/">PyPI</a></li></ul></div>
   </div>
-  <div class="legal"><span>© 2026 조각보 Jogakbo</span><span><a href="/terms/">이용 약관과 개인정보</a> · 공개한 코드는 MIT 라이선스</span></div>
+  <div class="legal"><span>© 2026 조각보 Jogakbo</span><span><a href="/terms/">이용 약관과 개인정보</a></span><span>공개한 코드는 MIT 라이선스</span></div>
 </div></footer>"""
 
 
@@ -67,7 +67,7 @@ def page(src: str, path: str, title: str, desc: str) -> str:
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{URL}{path}">
 <link rel="icon" href="/img/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=IBM+Plex+Sans+KR:wght@400;500;600&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono&display=swap">
 <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
@@ -93,9 +93,9 @@ def main() -> None:
         print("만듦", out.relative_to(SITE))
     (SITE / ".nojekyll").write_text("")
     # 없는 주소로 오면 보여 줄 쪽
-    nf = page("index", "", "페이지를 찾을 수 없습니다 · 조각보", "없는 주소입니다.")
+    nf = page("index", "", "페이지를 찾을 수 없습니다 | 조각보", "없는 주소입니다.")
     nf = nf.replace((SRC / "index.html").read_text(encoding="utf-8").strip(),
-                    '<div class="wrap page-head"><p class="kicker">404</p><h1>이 조각은 아직 없습니다</h1>'
+                    '<div class="wrap page-head"><h1>이 조각은 아직 없습니다</h1>'
                     '<p>주소가 바뀌었거나 잘못 입력된 것 같습니다. <a href="/">첫 화면</a>으로 가 보세요.</p></div>')
     (SITE / "404.html").write_text(nf, encoding="utf-8", newline="\n")
     print("만듦 404.html")

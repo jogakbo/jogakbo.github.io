@@ -1,148 +1,170 @@
-/* 조각보 사이트 공통 스타일. 색은 변수로만 쓴다. 고친 뒤 python build.py */
+/* 조각보 사이트 공통 스타일. 고친 뒤 python build.py
+ *
+ * 2026-12-07 다시 짬 — 한지·먹·쪽빛.
+ *   바탕은 서늘한 한지색, 글자는 먹, 주색은 쪽빛 하나. 오방색 계열(홍·치자·연두·분홍)은
+ *   조각보 무늬(.quilt, .swatch) 안에서만 쓴다. 화려함은 첫 화면의 조각보 한 곳에 모은다.
+ *   피한 것: 크림+세리프+테라코타, 카드 상자 남발, 색 막대 장식, ALL-CAPS 머리표, 화살표 링크,
+ *   모든 것에 같은 둥근 모서리와 그림자. 글꼴은 IBM Plex Sans KR 하나(굵기로 위계).
+ */
 :root {
-  --cloth: #fbf1e6; --sheet: #fffdf9; --ink: #33201d; --soft: #6d584f; --seam: #e5d5c2; --link: #27598f;
-  --coral: #ee857c; --yellow: #f7c677; --green: #86ba9f; --sky: #6c9cd6; --violet: #a796d0; --pink: #e2a1c4;
-  --on-patch: #2b1a17; --button: #33201d; --button-ink: #fffdf9;
-  --display: "Jua", "Malgun Gothic", sans-serif;
+  --paper: #f5f4f0; --sheet: #fcfcfa; --ink: #1d2024; --soft: #565c63; --seam: #dad7cf;
+  --jjok: #2b4c7e; --jjok-ink: #f5f4f0; --link: #25467a;
+  /* 조각 — 무늬 안에서만 */
+  --p-jjok: #2b4c7e; --p-hong: #a8423a; --p-chija: #d4a03c; --p-yeondu: #8ea35b;
+  --p-bunhong: #d59ba3; --p-meok: #2e3136; --p-hanji: #e9e5da;
+  --on-dark: #f5f4f0; --on-light: #1d2024;
   --body: "IBM Plex Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
   --mono: "IBM Plex Mono", Consolas, monospace;
+  --gutter: clamp(20px, 4vw, 56px);
 }
 @media (prefers-color-scheme: dark) { :root {
-  --cloth: #211b19; --sheet: #2b2422; --ink: #f5e9de; --soft: #c2afa3; --seam: #473b36; --link: #8db6e8;
-  --button: #f5e9de; --button-ink: #211b19; color-scheme: dark } }
+  --paper: #16181b; --sheet: #1e2125; --ink: #e9e7e1; --soft: #a6abb2; --seam: #33373d;
+  --jjok: #8fb0e0; --jjok-ink: #16181b; --link: #8fb0e0; --p-hanji: #d9d4c7; color-scheme: dark } }
+
 * { box-sizing: border-box }
 html { scroll-padding-top: 20px }
-body { margin: 0; background: var(--cloth); color: var(--ink); font: 400 17px/1.75 var(--body);
-  word-break: keep-all; overflow-wrap: anywhere }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 17px/1.75 var(--body);
+  word-break: keep-all; overflow-wrap: anywhere; -webkit-font-smoothing: antialiased }
 img { max-width: 100%; height: auto }
-.wrap { max-width: 1120px; margin-inline: auto;
-  padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)) }
-.narrow { max-width: 820px }
+.wrap { max-width: 1240px; margin-inline: auto;
+  padding-left: max(var(--gutter), env(safe-area-inset-left, 0px)); padding-right: max(var(--gutter), env(safe-area-inset-right, 0px)) }
+.narrow { max-width: 900px }
 h1, h2, h3, p, ol, ul { margin: 0; padding: 0 }
-h1, h2, h3 { font-family: var(--display); font-weight: 400; text-wrap: balance; line-height: 1.25 }
-h2 { font-size: clamp(28px, 4vw, 40px) }
-a { color: var(--link); text-underline-offset: 4px }
-:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 6px }
-code { font: 400 .92em var(--mono); background: var(--sheet); border: 1px solid var(--seam); border-radius: 6px; padding: 1px 6px }
-pre { margin: 16px 0 0; padding: 18px 20px; background: var(--sheet); border: 1px solid var(--seam); border-radius: 16px;
-  overflow-x: auto; font: 400 15px/1.8 var(--mono) }
+h1, h2, h3 { font-weight: 600; text-wrap: balance; line-height: 1.3; letter-spacing: -0.02em }
+h2 { font-size: clamp(26px, 3.2vw, 34px) }
+h3 { font-size: 20px }
+a { color: var(--link); text-underline-offset: 4px; text-decoration-thickness: 1px }
+:focus-visible { outline: 2px solid var(--jjok); outline-offset: 3px; border-radius: 2px }
+code { font: 400 .9em var(--mono); background: var(--sheet); border: 1px solid var(--seam); border-radius: 3px; padding: 1px 5px }
+pre { margin: 16px 0 0; padding: 16px 18px; background: var(--sheet); border: 1px solid var(--seam); border-radius: 4px;
+  overflow-x: auto; font: 400 14.5px/1.8 var(--mono) }
 pre code { background: none; border: 0; padding: 0 }
 
 /* 머리말 */
 .skip { position: absolute; left: -999px } .skip:focus { left: 12px; top: 12px; background: var(--sheet); padding: 8px 12px; z-index: 9 }
-.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-block: 20px }
-.name { display: flex; align-items: center; gap: 10px; font: 400 25px/1 var(--display); color: var(--ink); text-decoration: none }
-.name svg { width: 30px; height: 30px }
-.top nav { display: flex; flex-wrap: wrap; gap: 4px 20px }
-.top nav a { color: var(--ink); text-decoration: none; padding-block: 6px; border-bottom: 3px solid transparent }
-.top nav a:hover { border-color: var(--seam) }
-.top nav a[aria-current="page"] { border-color: var(--coral); font-weight: 600 }
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 28px; padding-block: 18px;
+  border-bottom: 1px solid var(--seam) }
+.name { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 19px; letter-spacing: -0.01em;
+  color: var(--ink); text-decoration: none }
+.name svg { width: 24px; height: 24px; color: var(--jjok) }
+.top nav { display: flex; flex-wrap: wrap; gap: 2px 22px; font-size: 15.5px }
+.top nav a { color: var(--soft); text-decoration: none; padding-block: 4px }
+.top nav a:hover { color: var(--ink) }
+.top nav a[aria-current="page"] { color: var(--ink); font-weight: 600; box-shadow: inset 0 -2px 0 var(--jjok) }
 
-/* 메인 */
-.hero { display: grid; grid-template-columns: 1.15fr .85fr; align-items: center; gap: 32px; padding-block: 32px 64px }
-.hero > div { min-width: 0 }
-.hero h1 { font-size: clamp(40px, 6.4vw, 72px); line-height: 1.16 }
-.hero p { margin-top: 22px; max-width: 33em; font-size: 19px; color: var(--soft) }
-.hero img { width: 100%; max-width: 420px; justify-self: center; display: block }
-.acts { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 30px }
-.btn { display: inline-block; background: var(--button); color: var(--button-ink); text-decoration: none; font-weight: 600;
-  padding: 13px 24px; border-radius: 999px }
-.btn:hover { opacity: .88 }
-.btn.ghost { background: transparent; color: var(--ink); border: 2px solid var(--ink); padding: 11px 22px }
-.note { margin-top: 14px; font-size: 15px; color: var(--soft) }
+/* 첫 화면 — 왼쪽 글, 오른쪽 조각보 */
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); align-items: center; gap: clamp(28px, 5vw, 72px);
+  padding-block: clamp(36px, 6vw, 80px) clamp(40px, 6vw, 88px) }
+.hero h1 { font-size: clamp(38px, 5.2vw, 64px); line-height: 1.18; letter-spacing: -0.035em }
+.hero p { margin-top: 22px; max-width: 30em; font-size: 18.5px; color: var(--soft) }
+.acts { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 30px }
+.btn { display: inline-block; background: var(--jjok); color: var(--jjok-ink); text-decoration: none; font-weight: 600;
+  padding: 12px 22px; border-radius: 4px }
+.btn:hover { filter: brightness(1.08) }
+.btn.ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink) }
+.note { margin-top: 18px; font-size: 15px; color: var(--soft) }
 
-section { padding-block: 52px }
-.lead { margin-top: 12px; max-width: 40em; color: var(--soft) }
-.more { display: inline-block; margin-top: 24px; font-weight: 600 }
+/* 조각보 — 조각마다 실제 부품. 조각 사이 틈(바탕색)이 바늘땀이다. */
+.quilt { display: grid; grid-template-columns: repeat(6, 1fr); grid-template-rows: repeat(6, minmax(56px, 1fr)); gap: 4px;
+  background: var(--paper); aspect-ratio: 1 / 1; width: 100%; max-width: 560px; justify-self: end }
+.quilt > * { position: relative; display: flex; flex-direction: column; justify-content: flex-end; padding: 12px 14px;
+  color: var(--on-light); text-decoration: none; font-size: 14px; line-height: 1.35; min-width: 0; overflow: hidden }
+.quilt b { font-size: 16px; font-weight: 600 }
+.quilt small { font-size: 12.5px; opacity: .82 }
+.quilt a:hover b { text-decoration: underline; text-underline-offset: 3px }
+.q-bobo { grid-column: 1 / 4; grid-row: 1 / 5; background: var(--p-hanji); justify-content: space-between !important }
+.q-bobo img { width: 78%; max-width: 250px; align-self: center; margin-top: 6px }
+.q-studio { grid-column: 4 / 7; grid-row: 1 / 3; background: var(--p-jjok); color: var(--on-dark) !important }
+.q-wiki { grid-column: 4 / 6; grid-row: 3 / 5; background: var(--p-yeondu) }
+.q-dot1 { grid-column: 6 / 7; grid-row: 3 / 4; background: var(--p-bunhong) }
+.q-dot2 { grid-column: 6 / 7; grid-row: 4 / 5; background: var(--p-meok) }
+.q-brain { grid-column: 1 / 3; grid-row: 5 / 7; background: var(--p-chija) }
+.q-dot3 { grid-column: 3 / 4; grid-row: 5 / 6; background: var(--p-jjok) }
+.q-dot4 { grid-column: 3 / 4; grid-row: 6 / 7; background: var(--p-hanji) }
+.q-research { grid-column: 4 / 7; grid-row: 5 / 7; background: var(--p-hong); color: var(--on-dark) !important }
 
-.cloth { display: grid; grid-template-columns: repeat(12, 1fr); border-radius: 32px; overflow: hidden; margin-top: 30px }
-.patch { min-width: 0; padding: 32px; color: var(--on-patch); display: flex; flex-direction: column; gap: 10px }
-.patch h3 { font-size: 27px }
-.patch p { max-width: 34em }
-.patch a { color: inherit; font-weight: 600; margin-top: auto; padding-top: 12px }
-.patch .tag { align-self: flex-start; font-size: 13px; font-weight: 600; border: 1.5px solid currentColor; border-radius: 999px; padding: 0 10px }
-.c-a { grid-column: 1 / 8; grid-row: 1 / 3; background: var(--sky); padding: 42px }
-.c-a h3 { font-size: clamp(32px, 4vw, 44px) }
-.c-b { grid-column: 8 / 13; background: var(--yellow) }
-.c-c { grid-column: 8 / 13; background: var(--green) }
-.c-d { grid-column: 1 / 6; background: var(--pink) }
-.c-e { grid-column: 6 / 8; background: var(--violet); align-items: center; justify-content: center }
-.c-e svg { width: 64px; height: 64px }
-.c-f { grid-column: 8 / 13; background: var(--coral) }
+section { padding-block: clamp(44px, 6vw, 72px) }
+section + section { border-top: 1px solid var(--seam) }
+.lead { margin-top: 12px; max-width: 42em; color: var(--soft) }
+.more { display: inline-block; margin-top: 26px; font-weight: 600 }
 
-.steps { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 24px; margin-top: 36px }
-.steps li { min-width: 0 }
-.steps b { display: block; font: 400 22px/1.3 var(--display); margin-bottom: 6px }
-.steps i { display: block; height: 12px; border-radius: 6px; margin-bottom: 16px }
-.steps span { color: var(--soft); font-size: 16px }
+/* 맡길 수 있는 일 — 상자 없이 글로 */
+.jobs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 40px; margin-top: 32px; list-style: none }
+.jobs h3 { margin-bottom: 6px }
+.jobs p { color: var(--soft); font-size: 16px }
 
-.office { margin-top: 30px; border-radius: 24px; overflow: hidden; background: #1a2028 }
+/* 쓰는 흐름 — 순서가 있으므로 번호를 쓴다 */
+.steps { list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; margin-top: 34px; counter-reset: s }
+.steps li { counter-increment: s; border-top: 1px solid var(--ink); padding-top: 14px }
+.steps li::before { content: counter(s); display: block; font-weight: 600; color: var(--jjok); font-size: 15px; margin-bottom: 4px }
+.steps b { display: block; font-size: 18px; font-weight: 600; margin-bottom: 4px }
+.steps span { color: var(--soft); font-size: 15.5px }
+
+.office { margin-top: 36px; overflow: hidden; background: #1a2028; border-radius: 2px }
 .office img { display: block; width: 100%; image-rendering: pixelated }
-.cap { margin-top: 10px; font-size: 15px; color: var(--soft) }
+.cap { margin-top: 10px; font-size: 14.5px; color: var(--soft) }
 
-.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; margin-top: 30px }
-.card { min-width: 0; background: var(--sheet); border: 1px solid var(--seam); border-radius: 22px; padding: 26px;
-  display: flex; flex-direction: column; gap: 8px }
-.card h3 { font-size: 23px }
-.card p { color: var(--soft); font-size: 16px }
-.card i { display: block; width: 36px; height: 8px; border-radius: 4px }
-.card a { margin-top: auto; padding-top: 8px; font-weight: 600 }
-
-.promise { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 28px; list-style: none }
-.promise li { border-top: 4px solid var(--coral); padding-top: 14px }
-.promise li:nth-child(2) { border-color: var(--yellow) } .promise li:nth-child(3) { border-color: var(--green) }
-.promise b { display: block; font: 400 21px/1.35 var(--display) }
+.promise { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 40px; margin-top: 28px; list-style: none }
+.promise b { display: block; font-size: 19px; font-weight: 600; margin-bottom: 4px }
 .promise span { color: var(--soft); font-size: 16px }
 
-.split { display: grid; grid-template-columns: 1fr 1fr; gap: 36px 56px; border-top: 1px solid var(--seam) }
+/* 부품 목록 — 첫 화면 조각과 같은 색 견본 */
+.parts { list-style: none; margin-top: 28px; border-top: 1px solid var(--seam) }
+.parts li { display: grid; grid-template-columns: 28px minmax(0, 220px) minmax(0, 1fr) auto; gap: 8px 20px; align-items: baseline;
+  padding-block: 18px; border-bottom: 1px solid var(--seam) }
+.swatch { width: 18px; height: 18px; align-self: center; display: block }
+.parts h3 { font-size: 18px }
+.parts p { color: var(--soft); font-size: 16px }
+.parts .state { font-size: 14px; color: var(--soft); white-space: nowrap }
+.parts .state.open { color: var(--link); font-weight: 600 }
+
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 36px 64px }
 .split > div { min-width: 0 }
-.split h2 { font-size: 30px }
+.split h2 { font-size: 26px }
 .split p { margin-top: 10px; color: var(--soft) }
 
 /* 하위 페이지 */
-.page-head { padding-block: 40px 8px }
-.page-head .kicker { font-weight: 600; color: var(--soft); font-size: 15px; letter-spacing: .04em }
-.page-head h1 { font-size: clamp(36px, 5.4vw, 58px); margin-top: 6px }
-.page-head p { margin-top: 16px; max-width: 40em; font-size: 19px; color: var(--soft) }
-.toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; list-style: none }
-.toc a { display: inline-block; text-decoration: none; color: var(--ink); background: var(--sheet); border: 1px solid var(--seam);
-  border-radius: 999px; padding: 4px 14px; font-size: 15px }
-.toc a:hover { border-color: var(--ink) }
+.page-head { padding-block: clamp(36px, 5vw, 64px) 8px }
+.page-head h1 { font-size: clamp(34px, 4.6vw, 52px); letter-spacing: -0.03em }
+.page-head p { margin-top: 16px; max-width: 40em; font-size: 18.5px; color: var(--soft) }
+.toc { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 24px; list-style: none; font-size: 15px }
+.toc a { color: var(--soft) } .toc a:hover { color: var(--ink) }
 
-.prose h2 { margin-top: 56px; font-size: clamp(26px, 3.4vw, 34px) }
+.prose h2 { margin-top: 56px; font-size: clamp(24px, 3vw, 30px) }
 .prose h2:first-child { margin-top: 0 }
-.prose h3 { margin-top: 30px; font-size: 22px }
+.prose h3 { margin-top: 30px; font-size: 20px }
 .prose p, .prose ul, .prose ol, .prose table, .prose pre, .prose .box, .prose details { margin-top: 14px }
 .prose ul, .prose ol { padding-left: 1.3em }
 .prose li + li { margin-top: 6px }
 .prose table { width: 100%; border-collapse: collapse; font-size: 16px; display: block; overflow-x: auto }
 .prose th, .prose td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--seam) }
 .prose th { font-weight: 600; white-space: nowrap }
-.box { background: var(--sheet); border: 1px solid var(--seam); border-left: 6px solid var(--sky); border-radius: 14px; padding: 16px 20px }
-.box.warn { border-left-color: var(--coral) }
-.box.ok { border-left-color: var(--green) }
-details { background: var(--sheet); border: 1px solid var(--seam); border-radius: 14px; padding: 12px 18px }
-details + details { margin-top: 10px }
+.box { border-left: 3px solid var(--jjok); padding: 4px 0 4px 18px }
+.box.warn { border-left-color: var(--p-hong) }
+.box.ok { border-left-color: var(--p-yeondu) }
+details { border-bottom: 1px solid var(--seam); padding: 12px 0 }
+details:first-of-type { border-top: 1px solid var(--seam) }
+details + details { margin-top: 0 !important }
 summary { cursor: pointer; font-weight: 600 }
 details p { margin-top: 8px; color: var(--soft) }
 
-.chat { margin-top: 16px; display: flex; flex-direction: column; gap: 10px; max-width: 640px }
-.chat p { margin: 0; padding: 10px 16px; border-radius: 18px; max-width: 88%; font-size: 16px }
-.chat .me { align-self: flex-end; background: var(--button); color: var(--button-ink); border-bottom-right-radius: 4px }
-.chat .ai { align-self: flex-start; background: var(--sheet); border: 1px solid var(--seam); border-bottom-left-radius: 4px }
+.chat { margin-top: 16px; display: flex; flex-direction: column; gap: 8px; max-width: 640px }
+.chat p { margin: 0; padding: 10px 14px; border-radius: 12px; max-width: 88%; font-size: 16px }
+.chat .me { align-self: flex-end; background: var(--jjok); color: var(--jjok-ink); border-bottom-right-radius: 3px }
+.chat .ai { align-self: flex-start; background: var(--sheet); border: 1px solid var(--seam); border-bottom-left-radius: 3px }
 .chat .ai b { display: block; font-size: 13px; color: var(--soft) }
 
-.timeline { list-style: none; margin-top: 24px; border-left: 3px solid var(--seam); padding-left: 0 }
-.timeline li { position: relative; padding: 0 0 30px 28px }
-.timeline li::before { content: ""; position: absolute; left: -9px; top: 8px; width: 15px; height: 15px; border-radius: 50%;
-  background: var(--coral); border: 3px solid var(--cloth) }
-.timeline time { font: 400 15px var(--mono); color: var(--soft) }
-.timeline h3 { font-size: 22px; margin-top: 2px }
+.timeline { list-style: none; margin-top: 24px; border-left: 1px solid var(--seam) }
+.timeline li { position: relative; padding: 0 0 30px 26px }
+.timeline li::before { content: ""; position: absolute; left: -5px; top: 10px; width: 9px; height: 9px; background: var(--jjok) }
+.timeline time { font-size: 14.5px; color: var(--soft) }
+.timeline h3 { font-size: 20px; margin-top: 2px }
 .timeline p, .timeline ul { margin-top: 6px; color: var(--soft); font-size: 16px }
 .timeline ul { padding-left: 1.2em }
-.label { display: inline-block; font: 600 12px/1.6 var(--body); border-radius: 999px; padding: 0 9px; margin-left: 6px;
-  vertical-align: middle; background: var(--yellow); color: var(--on-patch) }
-.label.release { background: var(--green) } .label.research { background: var(--violet) } .label.site { background: var(--sky) }
+.label { display: inline-block; font: 600 12px/1.6 var(--body); padding: 0 7px; margin-left: 6px; vertical-align: middle;
+  color: var(--on-light); background: var(--p-chija) }
+.label.release { background: var(--p-yeondu) } .label.research { background: var(--p-bunhong) }
+.label.site { background: var(--p-jjok); color: var(--on-dark) }
 
 /* 바닥글 */
 footer { margin-top: 40px; border-top: 1px solid var(--seam); color: var(--soft); font-size: 15px }
@@ -152,14 +174,21 @@ footer { margin-top: 40px; border-top: 1px solid var(--seam); color: var(--soft)
 .foot a { color: var(--soft) } .foot a:hover { color: var(--ink) }
 .legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; padding-block: 12px 40px; border-top: 1px solid var(--seam) }
 
+@media (max-width: 1080px) {
+  .jobs { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .steps { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+}
 @media (max-width: 860px) {
-  .hero { grid-template-columns: 1fr; padding-block: 8px 36px }
-  .hero img { max-width: 230px; order: -1 }
-  .cloth { border-radius: 24px }
-  .patch, .c-a { grid-column: 1 / -1; grid-row: auto; padding: 26px 22px }
-  .c-e { grid-column: 1 / 5; padding: 18px }
-  .c-f { grid-column: 5 / -1 }
+  .hero { grid-template-columns: 1fr; padding-block: 24px 40px }
+  .quilt { justify-self: stretch; max-width: none; aspect-ratio: auto; grid-template-rows: repeat(6, 64px) }
+  .q-bobo img { width: 56%; max-width: 160px }
   .steps { grid-template-columns: 1fr 1fr }
   .promise, .split { grid-template-columns: 1fr }
+  .parts li { grid-template-columns: 22px minmax(0, 1fr) auto }
+  .parts li p { grid-column: 2 / -1 }
   .foot { grid-template-columns: 1fr 1fr }
+}
+@media (max-width: 520px) {
+  .jobs, .steps { grid-template-columns: 1fr }
+  .quilt small { display: none }
 }
