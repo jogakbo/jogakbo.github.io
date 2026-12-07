@@ -3,7 +3,7 @@
     <h1>내 PC에서 돌아가는<br>나만의 AI 팀,<br>조각보</h1>
     <p>말로 일을 맡기면 비서 <b>보보</b>와 에이전트 팀이 자료를 찾아 읽고, 문장마다 근거를 달아 결과를 돌려드립니다. 바깥에 영향을 주는 일은 내가 승인해야 진행됩니다.</p>
     <div class="acts"><a class="btn" href="/guide/">시작하기</a><a class="btn ghost" href="/examples/">무엇을 맡길 수 있나요</a></div>
-    <p class="note">지금은 개인용으로 다듬는 단계입니다. 설치판은 준비 중이고, 부품 하나(<a href="#pieces">brainforge-mcp</a>)는 지금 바로 쓸 수 있습니다.</p>
+    <p class="note">조각보 스튜디오 첫 공개본(v0.1.0)이 나왔습니다. <a href="https://github.com/jogakbo/jogakbo-studio/releases/latest">설치판 내려받기</a> · <a href="https://github.com/jogakbo/jogakbo-studio">소스 보기</a></p>
   </div>
   <nav class="quilt" aria-label="조각보를 이루는 부품">
     <a class="q-bobo" href="#p-bobo"><b>보보</b><img src="/img/wave.webp" width="618" height="595" alt="손을 흔드는 조각보 캐릭터 보보"><small>말을 받는 비서</small></a>
@@ -122,7 +122,7 @@
   <p class="lead">조각보는 여러 부품을 이어 만든 하나의 서비스입니다. 부품마다 저장소가 따로 있고, 공개 준비가 끝난 것부터 엽니다.</p>
   <ul class="parts">
     <li id="p-bobo"><i class="swatch" style="background:var(--p-hanji);box-shadow:inset 0 0 0 1px var(--seam)"></i><h3>보보</h3><p>조각보의 얼굴이자 비서입니다. 대시보드와 메신저에서 말을 받고, 웹과 위키에서 근거를 찾아 답합니다.</p><span class="state">준비 중</span></li>
-    <li id="p-studio"><i class="swatch" style="background:var(--p-jjok)"></i><h3>조각보 스튜디오</h3><p>에이전트 팀의 작업장입니다. 일을 나누고, 초안을 쓰고, 서로 검토하고, 결재를 받습니다. 대시보드와 사랑방도 여기 있습니다.</p><span class="state">준비 중</span></li>
+    <li id="p-studio"><i class="swatch" style="background:var(--p-jjok)"></i><h3>조각보 스튜디오</h3><p>에이전트 팀의 작업장입니다. 일을 나누고, 초안을 쓰고, 서로 검토하고, 결재를 받습니다. 대시보드와 사랑방도 여기 있습니다. <a href="https://github.com/jogakbo/jogakbo-studio">저장소</a></p><span class="state open">공개</span></li>
     <li id="p-wiki"><i class="swatch" style="background:var(--p-yeondu)"></i><h3>지식 위키</h3><p>팀이 근거로 쓰는 위키입니다. 논문과 개념을 정리해 두고, 보보와 스튜디오가 같은 자료를 봅니다.</p><span class="state">준비 중</span></li>
     <li id="p-brain"><i class="swatch" style="background:var(--p-chija)"></i><h3>brainforge-mcp</h3><p>내 마크다운 위키를 AI가 검색하고 줄 번호까지 인용하게 해 주는 지식 부품입니다. 혼자서도 쓸 수 있습니다. <a href="https://github.com/jogakbo/brainforge-mcp">저장소</a></p><span class="state open">공개</span></li>
     <li><i class="swatch" style="background:var(--p-hong)"></i><h3>연구</h3><p>조각보를 만들며 직접 잰 것을 코드, 원자료와 함께 공개합니다. <a href="/research/">연구 보기</a></p><span class="state">기록</span></li>
@@ -133,6 +133,6 @@
   <div><h2>지금 바로 써 보기</h2><p>조각보의 지식 부품 brainforge-mcp는 지금 PyPI에 있습니다. <a href="https://docs.astral.sh/uv/">uv</a>가 있으면 설치 없이 시작합니다.</p>
 <pre><code>uvx brainforge-mcp init ~/my-brain</code></pre>
     <p><a href="/guide/#try">자세한 안내 보기</a></p></div>
-  <div><h2>소식 받기</h2><p>조각보 전체를 설치하는 판이 나오면 <a href="/news/">소식</a> 페이지와 <a href="https://github.com/jogakbo">GitHub 조직</a>에 먼저 알립니다. 궁금한 점은 <a href="/contact/">문의</a>로 보내 주세요.</p>
+  <div><h2>스튜디오 설치판</h2><p>Windows 10 이상, Python 3.11 이상이면 됩니다. <a href="https://github.com/jogakbo/jogakbo-studio/releases/latest">릴리스</a>에서 zip 을 받아 풀고 <code>install.ps1</code> 을 실행하세요. 새 버전은 <a href="/news/">소식</a> 페이지와 <a href="https://github.com/jogakbo">GitHub 조직</a>에 먼저 알립니다. 궁금한 점은 <a href="/contact/">문의</a>로 보내 주세요.</p>
     <div class="acts"><a class="btn" href="/news/">최근 소식</a><a href="/contact/">문의하기</a></div></div>
 </section>
