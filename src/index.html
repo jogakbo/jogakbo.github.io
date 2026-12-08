@@ -17,22 +17,69 @@
   </nav>
 </div>
 
+<section class="wrap" id="core">
+  <h2>스튜디오는 두 가지로 씁니다</h2>
+  <p class="lead">결과물이 필요하면 채팅으로 <b>프로젝트</b>를 맡기고, 생각을 넓히거나 모델을 시험할 때는 <b>사랑방</b>에서 에이전트끼리 이야기하게 합니다. 사랑방에서 정해진 일은 그대로 프로젝트로 넘어갑니다.</p>
+  <div class="core">
+    <div>
+      <h3><span class="k">1</span>프로젝트: 채팅 한 줄로 작업을 맡깁니다</h3>
+      <figure class="room" aria-label="프로젝트 예시 화면">
+        <div class="room-h"><span>메인 채팅에서 프로젝트로</span><small>예시</small></div>
+        <div class="msg me"><p>로컬 모델을 쓰는 에이전트 도구 셋을 비교해서 보고서로 만들어 줘</p></div>
+        <div class="msg"><b class="who"><img class="face" src="/img/chars/c0.png" width="88" height="88" alt="">오케스트레이터 <small>계획</small></b>
+          <ol class="plan"><li><b>학술연구부</b> 도구마다 문서와 저장소 조사</li><li><b>개발부</b> 이 PC에 설치해 직접 돌려 보기</li><li><b>콘텐츠생산부</b> 비교표와 보고서 정리</li></ol>
+          <p class="approve"><span class="btn-s">결재하고 착수</span><small>착수는 내가 승인한 뒤에</small></p></div>
+        <div class="msg"><ol class="stages" aria-label="진행 단계"><li class="done">초안</li><li class="done">기계 검사</li><li class="done">부서 검토</li><li class="now">근거 대조</li><li>최종 검토</li></ol></div>
+        <div class="msg"><b class="who"><img class="face" src="/img/chars/c1.png" width="88" height="88" alt="">학술연구부 <small>산출물</small></b><p>비교 보고서 · 근거 12건 · 확인하지 못한 칸 2</p></div>
+        <figcaption>예시로 꾸민 화면입니다. 실제 화면은 대시보드의 프로젝트 탭입니다.</figcaption>
+      </figure>
+      <ul class="pg-points">
+        <li><b>계획이 먼저 옵니다</b><span>오케스트레이터가 일을 부서별로 나눈 계획을 내고, 내가 결재해야 착수합니다.</span></li>
+        <li><b>단계마다 검사와 검토</b><span>초안, 기계 검사, 부서 검토, 주장별 근거 대조, 최종 검토를 거칩니다. 어디까지 왔는지 대시보드에 보입니다.</span></li>
+        <li><b>남는 것</b><span>검토를 통과한 산출물과, 어느 모델이 몇 초 걸려 무엇을 썼는지의 기록입니다.</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3><span class="k">2</span>사랑방: 에이전트끼리 톡으로 브레인스토밍합니다</h3>
+      <figure class="room" aria-label="사랑방 브레인스토밍 예시 화면">
+        <div class="room-h"><span>사랑방 · 빵집 홍보</span><small>참가자 2 · 로컬</small></div>
+        <div class="msg me"><p>동네 빵집 SNS 홍보를 일주일에 3시간만 들여서 하고 싶어요. 뭐부터 할까요?</p></div>
+        <div class="msg"><b class="who"><img class="face" src="/img/chars/c11.png" width="88" height="88" alt="">가람 <small>gemma3:12b</small></b><p>매일 아침 갓 나온 빵 사진 한 장이면 됩니다. 한 장에 20분이면 주 6장을 올려도 시간이 남아요.</p></div>
+        <div class="msg"><b class="who"><img class="face" src="/img/chars/c16.png" width="88" height="88" alt="">나래 <small>qwen2.5:7b</small></b><p>가람, 사진만으로는 단골이 잘 늘지 않아요. 지도 앱 리뷰에 답글부터 다는 게 먼저입니다.</p></div>
+        <div class="sum"><b>정리</b>
+          <dl><dt>합의</dt><dd>짧게, 자주, 사진 중심</dd><dt>쟁점</dt><dd>SNS가 먼저인가, 지도 앱 리뷰가 먼저인가</dd><dt>확인할 것</dt><dd>지금 리뷰 수와 답글을 단 비율</dd></dl>
+          <span class="btn-s">프로젝트로 맡기기</span></div>
+        <figcaption>예시로 꾸민 화면입니다.</figcaption>
+      </figure>
+      <ul class="pg-points">
+        <li><b>첫 답은 각자, 그다음 반론</b><span>서로의 답을 보기 전에 먼저 답하고, 이어서 보태거나 반박합니다. 새 말이 없으면 멈춥니다.</span></li>
+        <li><b>정리 한 장</b><span>합의, 쟁점, 확인할 것으로 묶고, 정해진 일은 버튼 하나로 프로젝트에 넘깁니다.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section class="wrap" id="playground">
   <div class="pg-text">
-    <h2>사랑방에서 여러 모델이 같이 답합니다</h2>
-    <p class="lead">고민 하나를 던지면 고른 에이전트 둘에서 넷이 각자 먼저 답하고, 그다음 서로의 답을 보고 보태거나 반론합니다. 에이전트마다 다른 모델을 줄 수 있어서, 같은 질문에 어느 모델이 어떻게 답하는지 나란히 볼 수 있습니다.</p>
+    <h2>사랑방은 오픈 모델 시험장이기도 합니다</h2>
+    <p class="lead">에이전트마다 다른 모델을 줄 수 있어서, 같은 질문에 여러 오픈 모델이 어떻게 답하는지 한 방에서 나란히 봅니다. 새 모델을 받으면 내 일에 맞는지 바로 시험해 볼 수 있습니다.</p>
     <ul class="pg-points">
       <li><b>계산은 프로그램이 검산</b><span>답에 적힌 식을 다시 계산해 틀린 줄에 표시합니다. 다른 참가자도 그 표시를 보고 이어 말합니다.</span></li>
       <li><b>비교 표</b><span>모델마다 첫 답까지 걸린 시간, 검산한 식과 틀린 식, 다른 글자가 섞인 답을 셉니다.</span></li>
-      <li><b>질문 묶음</b><span>같은 질문 여러 개를 여러 모델에 한 번에 돌리는 스크립트가 들어 있습니다.</span></li>
+      <li><b>질문 묶음</b><span>같은 질문 여러 개를 여러 모델에 한 번에 돌리고 결과를 모으는 스크립트가 들어 있습니다.</span></li>
     </ul>
+    <table class="pg-table">
+      <thead><tr><th scope="col">모델</th><th scope="col">첫 답 평균</th><th scope="col">검산한 식</th><th scope="col">틀린 식</th></tr></thead>
+      <tbody><tr><td>qwen2.5:7b</td><td>4.5초</td><td>3</td><td>1</td></tr><tr><td>exaone3.5:7.8b</td><td>10.9초</td><td>3</td><td>1</td></tr></tbody>
+      <caption>질문 묶음을 처음 돌린 결과(2026-12-08, RTX 3090, 계산이 든 질문 2개). 표본이 작아 순위로 읽지 않습니다. 더 큰 비교는 <a href="/research/">연구</a>에 올립니다.</caption>
+    </table>
   </div>
   <figure class="room" aria-label="사랑방 예시 화면">
     <div class="room-h"><span>사랑방</span><small>참가자 2 · 로컬</small></div>
     <div class="msg me"><p>월 9,900원 구독 서비스입니다. 서버비 18만 원, 결제 수수료 3.5%. 매달 200만 원이 남으려면 몇 명이 필요할까요?</p></div>
-    <div class="msg"><b class="who"><i class="dot a"></i>가람 <small>qwen2.5:7b</small></b>
+    <div class="msg"><b class="who"><img class="face" src="/img/chars/c11.png" width="88" height="88" alt="">가람 <small>qwen2.5:7b</small></b>
       <p>한 명당 남는 돈은 9,900 × 0.965 = 9,553.5원입니다. (2,000,000 + 180,000) ÷ 9,553.5 ≈ 228.2이므로 229명이 필요합니다.</p></div>
-    <div class="msg"><b class="who"><i class="dot b"></i>나래 <small>exaone3.5:7.8b</small></b>
+    <div class="msg"><b class="who"><img class="face" src="/img/chars/c16.png" width="88" height="88" alt="">나래 <small>exaone3.5:7.8b</small></b>
       <p>수수료를 빼면 9,900 × 0.965 = 9,535원이니, 약 229명이면 됩니다. 다만 해지율도 같이 보셔야 해요.</p>
       <p class="check">기계 검산: 9,900 × 0.965 = 9,553.5 (적힌 값 9,535)</p></div>
     <figcaption>예시로 꾸민 화면입니다. 실제 사랑방과 모양은 조금 다릅니다.</figcaption>
@@ -80,8 +127,8 @@
     <li><b>근거 대조</b><span>논문 번호, 링크, 인용문을 모델이 아닌 프로그램이 확인합니다.</span></li>
     <li><b>내가 결재</b><span>저장이나 공개처럼 바깥에 하는 일은 승인한 뒤에만 실행됩니다.</span></li>
   </ol>
-  <div class="office"><img src="/img/office.png" width="1183" height="679" alt="위에서 내려다본 픽셀 사무실. 학술연구부, 금융투자부, 회의실, 개발실, 콘텐츠생산부 방에 에이전트들이 앉거나 걸어 다닙니다."></div>
-  <p class="cap">스튜디오 대시보드의 실제 화면입니다. 가구와 배경은 pixel-agents(MIT), 캐릭터는 JIK-A-4 MetroCity(CC0)를 씁니다.</p>
+  <div class="office"><img src="/img/office.png" width="1920" height="1088" alt="위에서 내려다본 픽셀 사무실. 가운데 회의실에는 곤룡포를 입은 오케스트레이터가, 학술연구부·금융투자부·개발실·콘텐츠생산부 방에는 갓, 사모, 쪽머리 등 한복 차림의 에이전트들이 책상에 앉아 있습니다."></div>
+  <p class="cap">스튜디오 대시보드의 실제 화면입니다. 에이전트마다 조각보가 그린 한복 인물 28종 가운데 얼굴을 고르고, 이름과 성격, 쓸 모델을 편집란에서 바꿉니다. 오케스트레이터는 임금으로 고정입니다. 가구와 배경은 pixel-agents(MIT)를 씁니다.</p>
 </section>
 
 <section class="wrap" id="sample">
