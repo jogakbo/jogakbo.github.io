@@ -2,7 +2,7 @@
   <h1>시작하기</h1>
   <p>조각보를 처음 쓰는 분을 위한 안내입니다. 무엇으로 이루어져 있는지, 일을 어떻게 맡기는지, 지금 무엇을 써 볼 수 있는지 차례로 설명합니다.</p>
   <ul class="toc">
-    <li><a href="#install">설치하기</a></li><li><a href="#parts">구성</a></li><li><a href="#flow">쓰는 흐름</a></li><li><a href="#rooms">사랑방과 프로젝트</a></li><li><a href="#models">모델 고르기</a></li>
+    <li><a href="#new">처음 쓰는 분</a></li><li><a href="#install">설치하기</a></li><li><a href="#parts">구성</a></li><li><a href="#flow">쓰는 흐름</a></li><li><a href="#rooms">사랑방과 프로젝트</a></li><li><a href="#models">모델 고르기</a></li>
     <li><a href="#approve">결재</a></li><li><a href="#evidence">근거 규칙</a></li><li><a href="#team">내 팀으로 바꾸기</a></li>
     <li><a href="#try">지금 써 보기</a></li><li><a href="#faq">자주 묻는 질문</a></li>
   </ul>
@@ -10,6 +10,14 @@
 
 <div class="wrap narrow prose" style="padding-block:40px">
   <div class="box warn"><b>지금 상태:</b> 조각보는 개인용으로 먼저 다듬는 단계입니다. <a href="https://github.com/jogakbo/jogakbo-studio/releases/latest">조각보 스튜디오 설치판(v0.1.6)</a>이 공개됐습니다. zip 을 풀고 <code>powershell -ExecutionPolicy Bypass -File .\install.ps1</code> 을 실행하면 됩니다. 보보는 아직 준비 중이고, 지식 부품 <a href="#try">brainforge-mcp</a>는 따로 쓸 수 있습니다.</div>
+
+  <h2 id="new">처음 쓰는 분</h2>
+  <p>설치한 뒤 무엇부터 할지 모르겠다면 아래 세 쪽을 차례로 보세요. 스튜디오 안의 도움말(머리줄 ⓘ)과 같은 내용입니다.</p>
+  <ul>
+    <li><a href="/guide/first-hour/"><b>처음 1시간</b></a>: 처음 설정 다섯 단계, 예제 자료, 첫 질문, 첫 프로젝트를 결재까지</li>
+    <li><a href="/guide/add-to-wiki/"><b>위키에 자료 넣기</b></a>: 파일, 웹 주소, 글을 근거 자료로 넣기</li>
+    <li><a href="/guide/free-keys/"><b>무료 클라우드 키 받기</b></a>: Google AI Studio, OpenRouter, Cloudflare Workers AI 키를 FreeLLMAPI로 묶어 붙이기</li>
+  </ul>
 
   <h2 id="install">스튜디오 설치하기</h2>
   <p>조각보 스튜디오는 설치판 zip 하나로 설치합니다. 화면은 미리 빌드돼 있어 Node.js는 필요 없고, 관리자 권한 없이 압축을 푼 폴더 안에만 설치됩니다.</p>
@@ -19,7 +27,7 @@
   </ol>
 <pre><code>powershell -ExecutionPolicy Bypass -File .\install.ps1</code></pre>
   <p>Python 확인, 폴더 안 실행 환경과 패키지, Ollama(선택), 바탕화면 바로 가기, 켜기 순서로 진행합니다. Python이나 Ollama가 없으면 winget으로 설치할지 묻습니다.</p>
-  <p>처음 켜면 <b>처음 설정</b> 창이 모델, 위키, 보보 준비 상태를 보여 줍니다. 로컬 모델이 하나도 없으면 받을 모델을 고르는 칸이 나옵니다. 그다음부터는 바탕화면의 "조각보"로 켜고, <code>jogakbo.ps1 stop</code>으로 끕니다.</p>
+  <p>처음 켜면 <b>처음 설정</b> 창이 부르는 말, 모델, 무료 클라우드, 첫 자료, 시작의 다섯 단계로 안내합니다. 꼭 필요한 것은 모델 하나입니다(<a href="/guide/first-hour/#setup">처음 1시간</a>). 그다음부터는 바탕화면의 "조각보"로 켜고, <code>jogakbo.ps1 stop</code>으로 끕니다.</p>
   <table>
     <tr><th>필요한 것</th><th></th></tr>
     <tr><td>OS</td><td>Windows 10 이상 (기본). 리눅스·WSL·Docker도 됩니다</td></tr>

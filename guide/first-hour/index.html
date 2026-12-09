@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>처음 1시간 | 조각보</title>
+<meta name="description" content="조각보를 설치한 뒤 처음 한 시간: 처음 설정 다섯 단계, 위키에 자료 넣기, 보보에게 첫 질문, 첫 프로젝트를 결재까지.">
+<meta property="og:title" content="처음 1시간 | 조각보">
+<meta property="og:description" content="조각보를 설치한 뒤 처음 한 시간: 처음 설정 다섯 단계, 위키에 자료 넣기, 보보에게 첫 질문, 첫 프로젝트를 결재까지.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jogakbo.github.io/guide/first-hour/">
+<meta property="og:image" content="https://jogakbo.github.io/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jogakbo.github.io/guide/first-hour/">
+<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="wrap top">
+  <a class="name" href="/"><svg viewBox="40 34 432 432" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="56" stroke-linecap="round" stroke-linejoin="round" d="M 176 104 C 206 142 262 162 322 178 C 394 198 422 232 420 306 C 418 396 372 424 250 422 C 132 420 90 388 94 296 C 98 222 130 196 196 176 C 262 156 318 126 348 78"/></svg>조각보</a>
+  <nav aria-label="사이트 메뉴"><a href="/guide/">시작하기</a><a href="/examples/">활용 예시</a><a href="/research/">연구</a><a href="/news/">소식</a><a href="/contact/">문의</a><a href="https://github.com/jogakbo">GitHub</a></nav>
+</header>
+<main id="main">
+<div class="wrap narrow page-head">
+  <p class="eyebrow"><a href="/guide/">시작하기</a> · 처음 쓰는 분</p>
+  <h1>처음 1시간</h1>
+  <p>설치를 마쳤는데 무엇부터 할지 모르겠다면 이 순서로 한 바퀴 돌아 보세요. 모델 하나를 연결하고, 자료를 넣고, 보보에게 묻고, 프로젝트 하나를 결재까지 받아 봅니다. 스튜디오 도움말의 「처음 1시간」과 같은 내용입니다.</p>
+  <ul class="toc"><li><a href="#install">1. 설치</a></li><li><a href="#setup">2. 처음 설정</a></li><li><a href="#wiki">3. 자료 넣기</a></li><li><a href="#ask">4. 첫 질문</a></li><li><a href="#project">5. 첫 프로젝트</a></li><li><a href="#hermes">Hermes가 있으면</a></li><li><a href="#help">막히면</a></li></ul>
+</div>
+
+<div class="wrap narrow prose" style="padding-block:40px">
+  <h2 id="install">1. 설치</h2>
+  <p><a href="https://github.com/jogakbo/jogakbo-studio/releases/latest">설치판 zip</a>을 받아 풀고 <code>install.ps1</code>을 실행합니다. 자세한 것은 <a href="/guide/#install">설치 안내</a>에 있습니다. 내 PC에서 모델을 돌리려면 <a href="https://ollama.com/">Ollama</a>도 깔아 두세요.</p>
+
+  <h2 id="setup">2. 처음 설정 다섯 단계</h2>
+  <p>스튜디오를 처음 열면 <b>처음 설정</b> 창이 뜹니다. 꼭 해야 하는 것은 2단계 모델 하나뿐이고, 나머지는 건너뛰어도 됩니다. 위의 점을 눌러 아무 단계로나 옮겨 갈 수 있고, 나중에 메뉴의 <b>처음 설정</b>으로 다시 엽니다.</p>
+  <table class="wide">
+    <tr><th>단계</th><th>하는 일</th></tr>
+    <tr><td>1. 부르는 말</td><td>보보와 에이전트가 나를 부를 이름. 비우면 「사용자」입니다</td></tr>
+    <tr><td>2. 모델 <b>(꼭 필요)</b></td><td>Ollama가 있으면 권하는 모델(qwen2.5:7b, 약 4.7GB)을 버튼 하나로 받습니다. 내용이 PC 밖으로 나가지 않습니다</td></tr>
+    <tr><td>3. 무료 클라우드 (선택)</td><td>FreeLLMAPI 통합 키를 붙여 더 큰 모델을 무료 한도 안에서 씁니다. <a href="/guide/free-keys/">무료 클라우드 키 받기</a></td></tr>
+    <tr><td>4. 첫 자료 (선택)</td><td>자료 넣기 또는 예제 자료 넣기. 아래 3번과 같습니다</td></tr>
+    <tr><td>5. 시작</td><td>「보보에게 물어보기」나 「예제 프로젝트 맡기기」를 골라 바로 시작합니다</td></tr>
+  </table>
+  <figure class="shot"><img src="/img/guide/setup-kb-light.jpg" width="800" height="500" loading="lazy" alt="처음 설정 창 4단계 '위키에 첫 자료'. 문서 3개가 있다는 표시와 '자료 넣기', '예제 자료 넣기' 버튼, 위쪽에 다섯 단계 표시줄이 있습니다."><figcaption>처음 설정 4단계 「첫 자료」. 위의 점으로 아무 단계로나 옮겨 갑니다</figcaption></figure>
+  <p>설정을 마치면 화면 곳곳을 짚는 말풍선 네 개가 한 번 뜹니다: 보보에게 묻기, 위키에 자료 넣기, 프로젝트 맡기기, 막히면 도움말. 다시 보려면 도움말의 <b>화면 둘러보기</b>를 누릅니다.</p>
+
+  <h2 id="wiki">3. 위키에 첫 자료 넣기</h2>
+  <p><b>지식베이스</b> 탭 → <b>＋ 자료 넣기</b>. 가진 PDF·docx·글 파일, 웹 주소, 붙여 넣은 글을 넣습니다. 원문 그대로 저장되고 모델이 고쳐 쓰지 않습니다. 넣을 것이 없으면 <b>예제 자료 넣기</b>로 조각보 사용 안내 3편을 넣고, 나중에 <b>예제 지우기</b>로 한 번에 지웁니다. 자세한 것은 <a href="/guide/add-to-wiki/">위키에 자료 넣기</a>.</p>
+
+  <h2 id="ask">4. 보보에게 첫 질문</h2>
+  <p>메인 화면 입력창에서 넣은 자료에 대해 물어보세요. 답에 위키 근거가 붙습니다. 무엇을 물을지 모르겠으면 입력창 위의 「조각보로 무엇을 할 수 있어?」를 누릅니다.</p>
+  <p>Hermes가 없으면 보보는 <b>가벼운 보보</b>로 답합니다. 대화와 위키 근거, 첨부 파일 읽기는 되고 웹 검색과 웹 페이지 읽기는 하지 않습니다. 링크를 읽히려면 위키에 웹 주소로 넣은 뒤 물어보세요.</p>
+
+  <h2 id="project">5. 첫 프로젝트 맡기기</h2>
+  <p>프로젝트 탭이 비어 있으면 템플릿 카드 네 장이 보입니다. 하나를 누르면 메인 입력창이 <b>맡기기 모드</b>로 열리고 지시가 채워집니다. 고쳐 쓴 뒤 보내세요.</p>
+  <ol>
+    <li>오케스트레이터가 계획을 세웁니다.</li>
+    <li><b>결재함에 착수 승인이 올라옵니다.</b> 승인해야 부서가 움직입니다.</li>
+    <li>부서가 초안을 쓰고 검토합니다.</li>
+    <li>끝나면 결재함에 결과가 올라옵니다. 승인한 산출물만 위키에 쌓이고, 반려하면 쌓이지 않습니다. 「자료 불필요」 일과 로컬 전용 일은 승인해도 쌓지 않습니다.</li>
+  </ol>
+  <table class="wide">
+    <tr><th>템플릿</th><th>받는 것</th><th>작은 로컬 모델</th></tr>
+    <tr><td>회의 안건 초안</td><td>안건 다섯 개, 목적과 예상 시간, 합계</td><td>결재함까지 30초</td></tr>
+    <tr><td>비교표 만들기</td><td>표 하나와 세 줄 결론</td><td>결재함까지 36초</td></tr>
+    <tr><td>간단한 코드</td><td>파이썬 함수 하나와 예시 입출력</td><td>결재함까지 24초</td></tr>
+    <tr><td>위키 문서 요약 <small>(큰 모델에 알맞음)</small></td><td>위키 문서를 근거로 한 한 쪽 안내문</td><td>검토에서 멈춤</td></tr>
+  </table>
+  <p class="cap">조각보를 만드는 PC에서 qwen2.5:7b 하나만 연결하고 착수 승인부터 결재함까지 잰 값입니다(2026-12-10). 그래픽카드와 모델에 따라 달라집니다.</p>
+  <ul>
+    <li><b>「자료 불필요」:</b> 앞의 세 템플릿을 고르면 맡기기 칸 옆에 이 표시가 붙습니다. 위키를 찾지 않고, 예상 시간 같은 값을 지어냈다고 반려하지 않습니다. 실존 통계·논문·가격을 사실처럼 쓰는 것은 여전히 막습니다. 자료가 필요한 일로 고쳐 썼다면 ×를 눌러 빼세요.</li>
+    <li><b>작은 로컬 모델이면 산출물을 하나로 묶습니다.</b> 이 PC의 Ollama 모델이 14B 이하면 계획을 한 문서로 합쳐 씁니다. 큰 모델과 클라우드는 나눠서 씁니다.</li>
+    <li><b>결과는 결재 때 직접 읽어 보세요.</b> 작은 모델의 검토는 빈틈이 있습니다. 실측에서 비교표에 확인 안 된 가격이 들어갔는데 검토를 통과했고, 코드의 음수 처리 버그도 검토가 잡지 못했습니다.</li>
+  </ul>
+
+  <h2 id="hermes">Hermes가 있어야 되는 것</h2>
+  <p>보보는 Hermes 없이도 돕니다. 웹 검색이나 메신저가 필요할 때만 <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent</a>를 붙이세요. 붙이는 법은 스튜디오 도움말의 「보보에 도구 붙이기」에 있습니다.</p>
+  <table class="wide">
+    <tr><th></th><th>가벼운 보보 (기본)</th><th>보보 + Hermes</th></tr>
+    <tr><th>필요한 것</th><td>스튜디오만</td><td>Hermes Agent 설치</td></tr>
+    <tr><th>대화</th><td>됩니다</td><td>됩니다</td></tr>
+    <tr><th>위키 근거</th><td>붙입니다</td><td>붙입니다</td></tr>
+    <tr><th>웹 검색·웹 읽기 같은 도구</th><td>쓰지 않습니다. 필요하면 쓰지 못한다고 말합니다</td><td>씁니다. 바깥에 영향을 주는 일은 승인을 거칩니다</td></tr>
+    <tr><th>텔레그램·디스코드</th><td>안 됩니다</td><td>됩니다</td></tr>
+  </table>
+  <p>사랑방과 프로젝트는 Hermes와 상관없이 돕니다.</p>
+
+  <h2 id="help">막히면</h2>
+  <p>스튜디오 머리줄의 <b>ⓘ</b>나 메뉴의 <b>도움말</b>을 누르면 이 안내가 스튜디오 안에서 열립니다. 탭은 처음 1시간, 무료 클라우드 키 받기, 위키에 자료 넣기, 보보에 도구 붙이기, 자주 막히는 것입니다.</p>
+  <figure class="shot"><img src="/img/guide/help-start-dark.jpg" width="800" height="500" loading="lazy" alt="스튜디오 도움말 창의 '처음 1시간' 탭. 위쪽에 '처음 설정 다시 하기'와 '화면 둘러보기' 버튼, 아래에 1. 모델 하나 연결하기부터 이어지는 안내가 있습니다."><figcaption>스튜디오 안의 도움말</figcaption></figure>
+  <ul>
+    <li><b>보보가 "쓸 모델이 없다"고 합니다.</b> 처음 설정에서 모델을 받거나 클라우드를 연결하세요. Ollama가 켜져 있는지도 보세요.</li>
+    <li><b>프로젝트가 움직이지 않습니다.</b> 결재함에 착수 승인이 기다리고 있는지 보세요.</li>
+    <li><b>결과가 엉성합니다.</b> 지시를 짧고 분명하게 쓰거나(무엇을, 어떤 모양으로, 어디까지) 모델 설정에서 더 큰 모델을 고르세요.</li>
+  </ul>
+
+  <p class="next">더 읽기: <a href="/examples/#templates">활용 예시</a> · <a href="/guide/#team">내 팀으로 바꾸기</a></p>
+</div>
+</main>
+<footer><div class="wrap">
+  <div class="foot">
+    <div><a class="name" href="/" ><svg viewBox="40 34 432 432" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="56" stroke-linecap="round" stroke-linejoin="round" d="M 176 104 C 206 142 262 162 322 178 C 394 198 422 232 420 306 C 418 396 372 424 250 422 C 132 420 90 388 94 296 C 98 222 130 196 196 176 C 262 156 318 126 348 78"/></svg>조각보</a>
+      <p style="margin-top:10px">작은 조각을 이어 하나의 쓸모를 만듭니다.<br>Jogakbo is a personal AI team that runs on your own PC.</p></div>
+    <div><b>알아보기</b><ul><li><a href="/guide/">시작하기</a></li><li><a href="/guide/first-hour/">처음 1시간</a></li><li><a href="/examples/">활용 예시</a></li><li><a href="/research/">연구</a></li></ul></div>
+    <div><b>소식과 문의</b><ul><li><a href="/news/">소식</a></li><li><a href="/contact/">문의</a></li><li><a href="mailto:jogakbo.dev@gmail.com">jogakbo.dev@gmail.com</a></li></ul></div>
+    <div><b>코드</b><ul><li><a href="https://github.com/jogakbo">GitHub 조직</a></li><li><a href="https://github.com/jogakbo/brainforge-mcp">brainforge-mcp</a></li><li><a href="https://pypi.org/project/brainforge-mcp/">PyPI</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 조각보 Jogakbo</span><span><a href="/terms/">이용 약관과 개인정보</a></span><span>공개한 코드는 MIT 라이선스</span></div>
+</div></footer>
+</body>
+</html>

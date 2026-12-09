@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>위키에 자료 넣기 | 조각보</title>
+<meta name="description" content="조각보 스튜디오 지식베이스 탭에서 파일, 웹 주소, 글을 위키에 넣고 예제 자료로 먼저 해 보는 법.">
+<meta property="og:title" content="위키에 자료 넣기 | 조각보">
+<meta property="og:description" content="조각보 스튜디오 지식베이스 탭에서 파일, 웹 주소, 글을 위키에 넣고 예제 자료로 먼저 해 보는 법.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jogakbo.github.io/guide/add-to-wiki/">
+<meta property="og:image" content="https://jogakbo.github.io/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jogakbo.github.io/guide/add-to-wiki/">
+<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="wrap top">
+  <a class="name" href="/"><svg viewBox="40 34 432 432" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="56" stroke-linecap="round" stroke-linejoin="round" d="M 176 104 C 206 142 262 162 322 178 C 394 198 422 232 420 306 C 418 396 372 424 250 422 C 132 420 90 388 94 296 C 98 222 130 196 196 176 C 262 156 318 126 348 78"/></svg>조각보</a>
+  <nav aria-label="사이트 메뉴"><a href="/guide/">시작하기</a><a href="/examples/">활용 예시</a><a href="/research/">연구</a><a href="/news/">소식</a><a href="/contact/">문의</a><a href="https://github.com/jogakbo">GitHub</a></nav>
+</header>
+<main id="main">
+<div class="wrap narrow page-head">
+  <p class="eyebrow"><a href="/guide/">시작하기</a> · 처음 쓰는 분</p>
+  <h1>위키에 자료 넣기</h1>
+  <p>위키는 보보와 부서가 답할 때 근거로 찾아 쓰는 내 자료입니다. 처음 설치하면 비어 있으니 가진 문서나 웹 페이지를 넣어 두세요. 넣은 자료는 원문 그대로 저장되고 모델이 고쳐 쓰지 않습니다.</p>
+  <ul class="toc"><li><a href="#add">자료 넣기</a></li><li><a href="#examples">예제 자료</a></li><li><a href="#ask">넣은 뒤 묻기</a></li><li><a href="#stuck">안 될 때</a></li></ul>
+</div>
+
+<div class="wrap narrow prose" style="padding-block:40px">
+  <h2 id="add">자료 넣기</h2>
+  <p>스튜디오 <b>지식베이스</b> 탭 왼쪽의 <b>＋ 자료 넣기</b>를 누릅니다. 위키가 비어 있으면 가운데에도 같은 버튼이 있습니다.</p>
+  <figure class="shot"><img src="/img/guide/kb-empty-light.jpg" width="800" height="500" loading="lazy" alt="빈 지식베이스 탭. 왼쪽에 '＋ 자료 넣기' 버튼, 가운데에 '아직 위키에 문서가 없습니다'라는 안내와 '자료 넣기', '예제 자료 넣기' 버튼이 있습니다."><figcaption>처음 연 지식베이스 탭</figcaption></figure>
+  <p>창에는 넣는 방법이 셋 있습니다.</p>
+  <table class="wide">
+    <tr><th>탭</th><th>넣는 것</th><th>알아 둘 것</th></tr>
+    <tr><td><b>파일</b></td><td>PDF, docx, md, txt, csv, json, html</td><td>끌어다 놓거나 눌러서 고릅니다. 한 파일 25MB까지</td></tr>
+    <tr><td><b>웹 주소</b></td><td>공개된 웹 페이지, 웹에 있는 PDF</td><td>제목을 비우면 페이지 제목을 씁니다. 로그인이 필요한 페이지와 이 PC 안쪽·사설망 주소(예: <code>192.168.…</code>)는 받지 않습니다</td></tr>
+    <tr><td><b>글 붙여넣기</b></td><td>복사한 글</td><td>웹 주소로 본문이 잘 안 잡힐 때 페이지 내용을 복사해 넣습니다</td></tr>
+  </table>
+  <div class="shot-pair">
+    <figure class="shot"><img src="/img/guide/add-modal-dark.jpg" width="800" height="500" loading="lazy" alt="'위키에 자료 넣기' 창의 웹 주소 탭. 주소 칸과 제목 칸 아래에 'Example Domain'을 넣었다는 알림과, 192.168.0.1 같은 사설망 주소는 받지 않는다는 안내가 함께 보입니다."><figcaption>웹 주소 탭. 공개 페이지는 들어가고 사설망 주소는 거절합니다</figcaption></figure>
+    <figure class="shot m"><img src="/img/guide/add-modal-mobile.jpg" width="271" height="585" loading="lazy" alt="같은 창을 휴대폰 폭으로 본 모습. 파일 탭에 '파일을 끌어다 놓거나 눌러서 고르세요'라는 칸이 있습니다."><figcaption>좁은 화면의 파일 탭</figcaption></figure>
+  </div>
+  <ul>
+    <li>넣은 자료는 위키의 <b>읽을 거리</b>(<code>raw/articles</code>)에 들어갑니다.</li>
+    <li>같은 본문을 두 번 넣으면 하나만 남깁니다.</li>
+    <li>이미 쓰던 마크다운 위키 폴더가 있으면 스튜디오 옆 <code>knowledge-base</code> 폴더로 두거나 환경변수 <code>GRAPHRAG_KB_PATH</code>로 가리킨 뒤 스튜디오를 다시 시작하세요. 폴더 맨 위에 <code>SCHEMA.md</code>가 있어야 위키로 알아봅니다.</li>
+  </ul>
+
+  <h2 id="examples">예제 자료로 먼저 해 보기</h2>
+  <p>넣을 것이 마땅치 않으면 빈 화면의 <b>예제 자료 넣기</b>를 누릅니다. 조각보 쓰는 법을 담은 짧은 문서 3편이 들어갑니다. 다 써 보면 목록 위의 <b>예제 지우기</b>로 한 번에 지웁니다. 내가 넣은 자료는 지우지 않습니다.</p>
+  <figure class="shot"><img src="/img/guide/kb-examples-dark.jpg" width="800" height="501" loading="lazy" alt="예제를 넣은 지식베이스 탭. 왼쪽 읽을 거리에 3건이 있고, 가운데에 '예제 자료 3편이 읽을 거리에 들어 있습니다'라는 줄과 '예제 지우기' 버튼이 있습니다."><figcaption>예제 3편을 넣은 뒤</figcaption></figure>
+
+  <h2 id="ask">넣은 뒤 묻기</h2>
+  <p>메인 화면에서 보보에게 넣은 자료에 대해 물어보세요. 답에 위키 근거가 붙습니다. 프로젝트를 맡길 때도 부서가 같은 위키를 찾아 씁니다.</p>
+  <ul>
+    <li>문서 제목이나 본문에 있는 낱말로 물으면 잘 찾습니다. 뜻만 비슷한 말로 물으면 못 찾을 수 있습니다.</li>
+    <li>Hermes 없이 도는 <b>가벼운 보보</b>는 웹 페이지를 직접 열지 않습니다. 링크를 읽히려면 여기서 웹 주소로 넣은 뒤 물어보세요.</li>
+  </ul>
+
+  <h2 id="stuck">안 될 때</h2>
+  <ul>
+    <li><b>"본문을 거의 찾지 못했다"고 합니다.</b> 로그인이 필요하거나 화면을 스크립트로 그리는 페이지입니다. 내용을 복사해 글 붙여넣기로 넣으세요.</li>
+    <li><b>넣은 자료를 보보가 모릅니다.</b> 왼쪽 읽을 거리에 그 문서가 있는지 보고, 문서에 있는 낱말로 다시 물어보세요.</li>
+    <li><b>PDF를 넣었는데 내용이 없습니다.</b> 스캔한 PDF(글자가 그림)는 글자를 읽지 못합니다.</li>
+  </ul>
+
+  <p class="next">다음: <a href="/guide/first-hour/#project">첫 프로젝트 맡기기</a> · 더 큰 모델을 쓰려면 <a href="/guide/free-keys/">무료 클라우드 키 받기</a></p>
+</div>
+</main>
+<footer><div class="wrap">
+  <div class="foot">
+    <div><a class="name" href="/" ><svg viewBox="40 34 432 432" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="56" stroke-linecap="round" stroke-linejoin="round" d="M 176 104 C 206 142 262 162 322 178 C 394 198 422 232 420 306 C 418 396 372 424 250 422 C 132 420 90 388 94 296 C 98 222 130 196 196 176 C 262 156 318 126 348 78"/></svg>조각보</a>
+      <p style="margin-top:10px">작은 조각을 이어 하나의 쓸모를 만듭니다.<br>Jogakbo is a personal AI team that runs on your own PC.</p></div>
+    <div><b>알아보기</b><ul><li><a href="/guide/">시작하기</a></li><li><a href="/guide/first-hour/">처음 1시간</a></li><li><a href="/examples/">활용 예시</a></li><li><a href="/research/">연구</a></li></ul></div>
+    <div><b>소식과 문의</b><ul><li><a href="/news/">소식</a></li><li><a href="/contact/">문의</a></li><li><a href="mailto:jogakbo.dev@gmail.com">jogakbo.dev@gmail.com</a></li></ul></div>
+    <div><b>코드</b><ul><li><a href="https://github.com/jogakbo">GitHub 조직</a></li><li><a href="https://github.com/jogakbo/brainforge-mcp">brainforge-mcp</a></li><li><a href="https://pypi.org/project/brainforge-mcp/">PyPI</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 조각보 Jogakbo</span><span><a href="/terms/">이용 약관과 개인정보</a></span><span>공개한 코드는 MIT 라이선스</span></div>
+</div></footer>
+</body>
+</html>

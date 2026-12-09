@@ -15,6 +15,12 @@ PAGES = [
     ("index", "", None, "조각보: 내 PC에서 돌아가는 나만의 AI 팀",
      "말로 일을 맡기면 비서 보보와 에이전트 팀이 자료를 찾아 읽고, 근거를 달아 결과를 돌려드립니다."),
     ("guide", "guide/", "시작하기", "시작하기 | 조각보", "조각보를 처음 쓰는 분을 위한 안내: 구성, 쓰는 흐름, 모델 고르기, 결재, 지금 써 볼 수 있는 것."),
+    ("guide-first-hour", "guide/first-hour/", None, "처음 1시간 | 조각보",
+     "조각보를 설치한 뒤 처음 한 시간: 처음 설정 다섯 단계, 위키에 자료 넣기, 보보에게 첫 질문, 첫 프로젝트를 결재까지."),
+    ("guide-keys", "guide/free-keys/", None, "무료 클라우드 키 받기 | 조각보",
+     "Google AI Studio, OpenRouter, Cloudflare Workers AI에서 무료 키를 받아 FreeLLMAPI로 묶고 조각보 스튜디오에 붙이는 법."),
+    ("guide-wiki", "guide/add-to-wiki/", None, "위키에 자료 넣기 | 조각보",
+     "조각보 스튜디오 지식베이스 탭에서 파일, 웹 주소, 글을 위키에 넣고 예제 자료로 먼저 해 보는 법."),
     ("examples", "examples/", "활용 예시", "활용 예시 | 조각보", "연구 정리, 자료 비교, 개인 비서, 여럿이 검토하기, 민감한 자료. 조각보로 일을 맡기는 장면과 받는 결과물."),
     ("research", "research/", "연구", "연구 | 조각보", "조각보를 만들며 직접 재고 공개하는 연구와 그 진행 상황."),
     ("research-playground", "research/playground/", None, "무료 AI 모델 10종의 계산 비교 | 조각보",
@@ -43,7 +49,7 @@ FOOT = f"""<footer><div class="wrap">
   <div class="foot">
     <div><a class="name" href="/" >{MARK}조각보</a>
       <p style="margin-top:10px">작은 조각을 이어 하나의 쓸모를 만듭니다.<br>Jogakbo is a personal AI team that runs on your own PC.</p></div>
-    <div><b>알아보기</b><ul><li><a href="/guide/">시작하기</a></li><li><a href="/examples/">활용 예시</a></li><li><a href="/research/">연구</a></li></ul></div>
+    <div><b>알아보기</b><ul><li><a href="/guide/">시작하기</a></li><li><a href="/guide/first-hour/">처음 1시간</a></li><li><a href="/examples/">활용 예시</a></li><li><a href="/research/">연구</a></li></ul></div>
     <div><b>소식과 문의</b><ul><li><a href="/news/">소식</a></li><li><a href="/contact/">문의</a></li><li><a href="mailto:jogakbo.dev@gmail.com">jogakbo.dev@gmail.com</a></li></ul></div>
     <div><b>코드</b><ul><li><a href="https://github.com/jogakbo">GitHub 조직</a></li><li><a href="https://github.com/jogakbo/brainforge-mcp">brainforge-mcp</a></li><li><a href="https://pypi.org/project/brainforge-mcp/">PyPI</a></li></ul></div>
   </div>

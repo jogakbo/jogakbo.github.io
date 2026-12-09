@@ -241,6 +241,15 @@ footer { margin-top: 40px; border-top: 1px solid var(--seam); color: var(--soft)
 .vs-tip { margin-top: 18px; max-width: 42em; color: var(--soft) }
 .vs-tip b { color: var(--ink) }
 
+/* 안내 쪽의 화면 사진 */
+.shot { margin: 18px 0 0 }
+.prose table.wide th, .prose table.wide td { min-width: 8.5em }
+.prose table.wide td:first-child { white-space: nowrap; min-width: 0 }
+.shot img { display: block; width: 100%; box-shadow: 0 0 0 1px var(--seam) }
+.shot figcaption { margin-top: 8px; font-size: 14.5px; color: var(--soft) }
+.shot-pair { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); gap: 16px; align-items: start }
+.next { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--seam); color: var(--soft) }
+
 @media (max-width: 1080px) {
   .jobs { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .steps { grid-template-columns: repeat(3, minmax(0, 1fr)) }
@@ -250,7 +259,8 @@ footer { margin-top: 40px; border-top: 1px solid var(--seam); color: var(--soft)
   .quilt { justify-self: stretch; max-width: none; aspect-ratio: auto; grid-template-rows: repeat(6, 64px) }
   .q-bobo img { width: 56%; max-width: 160px }
   .steps { grid-template-columns: 1fr 1fr }
-  .promise, .split, .specimen, .case { grid-template-columns: 1fr }
+  .promise, .split, .specimen, .case, .shot-pair { grid-template-columns: 1fr }
+  .shot-pair .m { max-width: 280px }
   .parts li { grid-template-columns: 22px minmax(0, 1fr) auto }
   .parts li p { grid-column: 2 / -1 }
   .foot { grid-template-columns: 1fr 1fr }
