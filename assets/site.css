@@ -153,8 +153,8 @@ summary { cursor: pointer; font-weight: 600 }
 details p { margin-top: 8px; color: var(--soft) }
 
 .timeline { list-style: none; margin-top: 24px; border-left: 1px solid var(--seam) }
-.timeline li { position: relative; padding: 0 0 30px 26px }
-.timeline li::before { content: ""; position: absolute; left: -5px; top: 10px; width: 9px; height: 9px; background: var(--jjok) }
+.timeline > li { position: relative; padding: 0 0 30px 26px }
+.timeline > li::before { content: ""; position: absolute; left: -5px; top: 10px; width: 9px; height: 9px; background: var(--jjok) }
 .timeline time { font-size: 14.5px; color: var(--soft) }
 .timeline h3 { font-size: 20px; margin-top: 2px }
 .timeline p, .timeline ul { margin-top: 6px; color: var(--soft); font-size: 16px }
