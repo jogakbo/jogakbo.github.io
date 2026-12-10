@@ -124,7 +124,7 @@
     <li><b>맡기기</b><span>대시보드 맨 위 「＋ 새 프로젝트」에 할 일을 적습니다. 텔레그램, 디스코드에서는 보보에게 /맡기기로 보냅니다.</span></li>
     <li><b>찾아 읽기</b><span>오케스트레이터가 부서별로 나누고, 부서가 위키에서 근거를 찾아 읽습니다.</span></li>
     <li><b>초안과 검토</b><span>담당 에이전트가 쓰고 다른 에이전트가 검토합니다.</span></li>
-    <li><b>근거 대조</b><span>논문 번호, 링크, 인용문을 모델이 아닌 프로그램이 확인합니다.</span></li>
+    <li><b>근거 대조</b><span>논문 번호, 링크, 인용문, 수치를 모델이 아닌 프로그램이 확인합니다. 보보의 답도 같은 검사를 거칩니다.</span></li>
     <li><b>내가 결재</b><span>저장이나 공개처럼 바깥에 하는 일은 승인한 뒤에만 실행됩니다.</span></li>
   </ol>
   <div class="office"><img src="/img/office.png" width="1920" height="1088" alt="위에서 내려다본 픽셀 사무실. 가운데 회의실에는 곤룡포를 입은 오케스트레이터가, 학술연구부·금융투자부·개발실·콘텐츠생산부 방에는 갓, 사모, 쪽머리 등 한복 차림의 에이전트들이 책상에 앉아 있습니다."></div>
@@ -191,7 +191,7 @@
   <h2>조각보를 이루는 부품</h2>
   <p class="lead">조각보는 여러 부품을 이어 만든 하나의 서비스입니다. 부품마다 저장소가 따로 있고, 공개 준비가 끝난 것부터 엽니다.</p>
   <ul class="parts">
-    <li id="p-bobo"><i class="swatch" style="background:var(--p-hanji);box-shadow:inset 0 0 0 1px var(--seam)"></i><h3>보보</h3><p>조각보의 얼굴이자 비서입니다. 스튜디오 설치판에 든 가벼운 보보가 대화하고, 위키에서 근거를 찾아 붙여 답합니다. 웹 검색과 메신저는 Hermes를 붙여야 되고, 메신저 비서는 개인용으로 다듬는 중입니다.</p><span class="state open">스튜디오에 포함</span></li>
+    <li id="p-bobo"><i class="swatch" style="background:var(--p-hanji);box-shadow:inset 0 0 0 1px var(--seam)"></i><h3>보보</h3><p>조각보의 얼굴이자 비서입니다. 설치만 하면 기본 보보가 위키에서 근거를 찾아 붙여 답하고, 답 속 수치와 인용을 프로그램이 근거와 대조합니다. Hermes를 붙이면 웹 검색과 메신저를 쓰는 확장 보보가 되고, 메신저 비서는 개인용으로 다듬는 중입니다.</p><span class="state open">스튜디오에 포함</span></li>
     <li id="p-studio"><i class="swatch" style="background:var(--p-jjok)"></i><h3>조각보 스튜디오</h3><p>에이전트 팀의 작업장입니다. 일을 나누고, 초안을 쓰고, 서로 검토하고, 결재를 받습니다. 대시보드와 사랑방도 여기 있습니다. <a href="https://github.com/jogakbo/jogakbo-studio">저장소</a></p><span class="state open">공개</span></li>
     <li id="p-wiki"><i class="swatch" style="background:var(--p-yeondu)"></i><h3>지식 위키</h3><p>팀이 근거로 쓰는 위키입니다. 스튜디오 지식베이스 탭에서 내 자료를 넣어 채우고, 보보와 부서가 같은 자료를 봅니다. 만드는 사람이 쓰는 논문 위키는 개인용으로 다듬는 중입니다.</p><span class="state open">스튜디오에 포함</span></li>
     <li id="p-brain"><i class="swatch" style="background:var(--p-chija)"></i><h3>brainforge-mcp</h3><p>내 마크다운 위키를 AI가 검색하고 줄 번호까지 인용하게 해 주는 지식 부품입니다. 혼자서도 쓸 수 있습니다. <a href="https://github.com/jogakbo/brainforge-mcp">저장소</a></p><span class="state open">공개</span></li>
@@ -214,7 +214,7 @@
     <details><summary>내 자료가 밖으로 나가나요?</summary><p>로컬 모델로 지정한 일은 PC 밖으로 나가지 않습니다. 클라우드 모델이 낀 사랑방은 방 위에 그렇게 표시됩니다. 서버는 이 PC 안(127.0.0.1)에서만 열립니다.</p></details>
     <details><summary>어떤 PC가 필요한가요?</summary><p>Windows 10 이상과 Python 3.11 이상이면 설치됩니다. 7B 크기의 로컬 모델을 빠르게 돌리려면 그래픽카드가 있는 편이 좋고, 없으면 클라우드 모델을 연결해 씁니다.</p></details>
     <details><summary>설치판은 믿을 수 있나요?</summary><p>소스가 모두 <a href="https://github.com/jogakbo/jogakbo-studio">공개 저장소</a>에 있고, 설치판 zip은 그 저장소에서 GitHub Actions가 빌드하고 시험을 통과한 뒤 만듭니다. 관리자 권한 없이 압축을 푼 폴더 안에만 설치됩니다.</p></details>
-    <details><summary>보보는 언제 쓸 수 있나요?</summary><p>메신저 비서 보보는 아직 개인용으로 다듬는 중입니다. 스튜디오에는 도구 없이 답하는 가벼운 보보가 들어 있습니다.</p></details>
+    <details><summary>보보는 언제 쓸 수 있나요?</summary><p>스튜디오를 설치하면 바로 <b>기본 보보</b>와 대화할 수 있습니다. 위키에서 근거를 찾아 답에 붙이고, 답 속 수치와 인용은 프로그램이 근거와 대조합니다. <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent</a>를 붙이면 웹 검색과 메신저를 쓰는 <b>확장 보보</b>가 되고, Hermes가 꺼지면 기본 보보가 이어 받습니다. 만드는 사람이 쓰는 메신저 비서 설정은 아직 개인용으로 다듬는 중입니다.</p></details>
   </div>
 </section>
 
