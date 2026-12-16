@@ -245,6 +245,7 @@ footer { margin-top: 40px; border-top: 1px solid var(--seam); color: var(--soft)
 .shot { margin: 18px 0 0 }
 .prose table.wide th, .prose table.wide td { min-width: 8.5em }
 .prose table.wide td:first-child { white-space: nowrap; min-width: 0 }
+.prose table.lab td:first-child { white-space: nowrap }
 .shot img { display: block; width: 100%; box-shadow: 0 0 0 1px var(--seam) }
 .shot figcaption { margin-top: 8px; font-size: 14.5px; color: var(--soft) }
 .shot-pair { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); gap: 16px; align-items: start }

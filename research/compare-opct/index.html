@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>같은 문제, 다른 접근: OPCT와 조각보 | 조각보</title>
+<meta name="description" content="AI에게 일을 맡기는 같은 문제를 OPCT와 조각보가 어떻게 다르게 푸는지, 확인한 사실만으로 나란히 놓은 비교 노트.">
+<meta property="og:title" content="같은 문제, 다른 접근: OPCT와 조각보 | 조각보">
+<meta property="og:description" content="AI에게 일을 맡기는 같은 문제를 OPCT와 조각보가 어떻게 다르게 푸는지, 확인한 사실만으로 나란히 놓은 비교 노트.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jogakbo.github.io/research/compare-opct/">
+<meta property="og:image" content="https://jogakbo.github.io/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jogakbo.github.io/research/compare-opct/">
+<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="wrap top">
+  <a class="name" href="/"><svg viewBox="40 34 432 432" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="56" stroke-linecap="round" stroke-linejoin="round" d="M 176 104 C 206 142 262 162 322 178 C 394 198 422 232 420 306 C 418 396 372 424 250 422 C 132 420 90 388 94 296 C 98 222 130 196 196 176 C 262 156 318 126 348 78"/></svg>조각보</a>
+  <nav aria-label="사이트 메뉴"><a href="/guide/">시작하기</a><a href="/examples/">활용 예시</a><a href="/research/">연구</a><a href="/news/">소식</a><a href="/contact/">문의</a><a href="https://github.com/jogakbo">GitHub</a></nav>
+</header>
+<main id="main">
+<div class="wrap narrow page-head">
+  <p class="eyebrow"><a href="/research/">연구</a> · 비교 노트 1</p>
+  <h1>같은 문제, 다른 접근: OPCT와 조각보</h1>
+  <p>내 PC에서 AI 여럿에게 일을 맡긴다는 같은 문제를, CONNECT AI LAB의 OPCT와 조각보는 다르게 풉니다. 어느 쪽이 낫다고 말하려는 글이 아닙니다. 두 접근이 어디서 갈리는지, 조각보가 무엇을 고르고 무엇을 포기했는지 적었습니다.</p>
+  <p class="meta">2026년 12월 11일 확인 · OPCT는 설치하거나 실행하지 않았고, 공개 영상 1편·사이트·GitHub README로 확인한 것만 적었습니다</p>
+</div>
+
+<div class="wrap narrow prose" style="padding-block:40px">
+  <h2>나란히 놓기</h2>
+  <table class="lab">
+    <tr><th></th><th>OPCT</th><th>조각보</th></tr>
+    <tr><td>형태</td><td>무료 로컬 데스크톱 앱. macOS, Windows 10/11</td><td>무료 로컬 앱(MIT). Windows 10 이상, 리눅스·Docker</td></tr>
+    <tr><td>일 맡기기</td><td>에이전트를 고용해 모델·머신·브라우저와 선으로 잇는 워크플로우를 직접 설계. 요일·시각·간격으로 되풀이하는 루틴</td><td>「＋ 새 프로젝트」에 말로 적으면 부서가 계획을 내고, 승인한 뒤 나눠 처리</td></tr>
+    <tr><td>모델</td><td>로컬(Ollama, LM Studio)과 Claude Code·Codex·Antigravity(구독 로그인 또는 API 키)</td><td>로컬(Ollama)이 기본. 무료 클라우드 키와 API 키를 붙여 고름</td></tr>
+    <tr><td>여러 기계</td><td>초대 코드로 여러 대의 맥을 묶음</td><td>PC 한 대</td></tr>
+    <tr><td>지식</td><td>RAG 칸이 있음. 영상에서 아직 크게 작동하지 않는다고 설명</td><td>위키가 중심. 줄 단위 출처와 자료 종류, 검색 품질 기준선</td></tr>
+    <tr><td>답 검증</td><td>조사한 자료에서는 찾지 못함</td><td>답 속 인용·수치·"없다"를 프로그램이 근거 줄과 대조. 문항 33개로 측정해 공개</td></tr>
+    <tr><td>바깥 행동</td><td>시연에서 Threads 자동 게시. 민감한 실행 전에 사람 승인, 무인 모드도 있음</td><td>외부 게시는 기본으로 하지 않음. 저장·공개는 결재함을 거침</td></tr>
+    <tr><td>나누기</td><td>워크플로우 스토어(공유할 때 비밀값을 지움), 브레인 팩</td><td>없음</td></tr>
+    <tr><td>배우는 곳</td><td>유튜브 채널과 교육 과정(AI CITY BUILDERS)</td><td>홈페이지 안내 쪽</td></tr>
+    <tr><td>API 키 저장</td><td>로컬 파일(<code>provider-keys.json</code>)</td><td>로컬 파일(<code>.env</code>). 둘 다 평문</td></tr>
+    <tr><td>소스</td><td>사이트가 링크한 HQ 저장소는 확인 날 404. 함께 쓰는 ELDO 브라우저와 에이전트 묶음은 MIT로 공개</td><td><a href="https://github.com/jogakbo/jogakbo-studio">스튜디오 저장소</a> MIT 공개</td></tr>
+  </table>
+
+  <h2>조각보가 뒤지는 곳</h2>
+  <ul>
+    <li><b>여러 기계 묶기가 없습니다.</b> 조각보는 PC 한 대에서 돕니다.</li>
+    <li><b>나누는 곳이 없습니다.</b> 워크플로우나 지식 묶음을 주고받는 스토어가 없습니다.</li>
+    <li><b>내가 직접 짜는 워크플로우·루틴 화면이 없습니다.</b> 정기 작업은 안에서 돌지만 화면에서 켜고 끌 수 없습니다.</li>
+    <li><b>로그인된 웹에서 행동하는 손이 없습니다.</b> OPCT는 ELDO 브라우저를 씁니다.</li>
+    <li><b>배우는 생태계가 없습니다.</b> 교육 채널, 과정, 커뮤니티가 없습니다.</li>
+    <li><b>비밀값 평문 저장은 같습니다.</b> 조각보도 키를 <code>.env</code> 평문으로 둡니다. OS 자격 증명 저장소로 옮기는 것이 우리 쪽 과제입니다.</li>
+  </ul>
+
+  <h2>조각보가 이렇게 고른 이유</h2>
+  <ul>
+    <li><b>먼저 맞는지 본다.</b> 에이전트를 더 붙이는 대신, 답이 근거와 맞는지를 프로그램이 대조하게 했습니다. 붙이기 전과 뒤를 같은 문항 33개로 재었고, 기본 보보의 치명 실패는 7·7·9건에서 2·2·0건으로, 확장 보보는 12건에서 1건으로 줄었습니다. 아직 못 잡는 실패도 함께 적었습니다. <a href="/research/truthful/">측정 노트 1</a></li>
+    <li><b>근거는 줄 단위로.</b> 답에 붙는 근거는 문서 이름이 아니라 줄 번호와 자료 종류(논문, 커뮤니티 글, 뉴스)입니다. 수치가 커뮤니티 글에서 왔으면 그렇다고 답에 붙입니다.</li>
+    <li><b>로컬이 먼저.</b> 처음 1시간을 무료 로컬 모델과 무료 클라우드 키로 끝낼 수 있게 짰습니다. 유료 구독 없이도 돌아가야 한다고 보았습니다.</li>
+    <li><b>바깥 일은 결재 뒤에.</b> 자동 게시처럼 멈추지 않고 끝까지 가는 쪽 대신, 저장과 공개를 사람이 승인하게 했습니다. 그만큼 사람 손이 더 갑니다.</li>
+  </ul>
+  <p>두 접근은 함께 쓸 수도 있습니다. OPCT는 도구 칸에 MCP를 꽂을 수 있고, 조각보의 지식 부품 <a href="https://github.com/jogakbo/brainforge-mcp">brainforge-mcp</a>는 MCP 서버입니다.</p>
+
+  <h2>확인한 자료</h2>
+  <ul>
+    <li><a href="https://www.youtube.com/watch?v=_seqtZ44BvU">OPCT 소개 영상</a> (2026-12-10 공개, 37분). 전체를 받아써 읽었습니다.</li>
+    <li><a href="https://opct.ai">opct.ai</a>, <a href="https://eldobrowser.com">eldobrowser.com</a>, <a href="https://aicitybuilders.com">aicitybuilders.com</a></li>
+    <li><a href="https://github.com/wonseokjung/eldo">ELDO 저장소 README</a></li>
+    <li>확인하지 못한 것: OPCT의 실제 동작과 라이선스, 가격, 멤버십 전용 영상의 내용. 영상 속 "하루 35개의 일" 같은 숫자는 검증하지 않아 표에 넣지 않았습니다.</li>
+    <li>틀린 곳이 있으면 <a href="/contact/">문의</a>로 알려 주세요. 고치고 고친 날을 적겠습니다.</li>
+  </ul>
+  <p class="meta">사실 조사와 초안 작성에 AI(Claude)를 썼고, 공개 전에 저자가 원문을 검토합니다.</p>
+</div>
+</main>
+<footer><div class="wrap">
+  <div class="foot">
+    <div><a class="name" href="/" ><svg viewBox="40 34 432 432" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="56" stroke-linecap="round" stroke-linejoin="round" d="M 176 104 C 206 142 262 162 322 178 C 394 198 422 232 420 306 C 418 396 372 424 250 422 C 132 420 90 388 94 296 C 98 222 130 196 196 176 C 262 156 318 126 348 78"/></svg>조각보</a>
+      <p style="margin-top:10px">작은 조각을 이어 하나의 쓸모를 만듭니다.<br>Jogakbo is a personal AI team that runs on your own PC.</p></div>
+    <div><b>알아보기</b><ul><li><a href="/guide/">시작하기</a></li><li><a href="/guide/first-hour/">처음 1시간</a></li><li><a href="/examples/">활용 예시</a></li><li><a href="/research/">연구</a></li></ul></div>
+    <div><b>소식과 문의</b><ul><li><a href="/news/">소식</a></li><li><a href="/contact/">문의</a></li><li><a href="mailto:jogakbo.dev@gmail.com">jogakbo.dev@gmail.com</a></li></ul></div>
+    <div><b>코드</b><ul><li><a href="https://github.com/jogakbo">GitHub 조직</a></li><li><a href="https://github.com/jogakbo/brainforge-mcp">brainforge-mcp</a></li><li><a href="https://pypi.org/project/brainforge-mcp/">PyPI</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 조각보 Jogakbo</span><span><a href="/terms/">이용 약관과 개인정보</a></span><span>공개한 코드는 MIT 라이선스</span></div>
+</div></footer>
+</body>
+</html>
