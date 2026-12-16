@@ -9,13 +9,21 @@
   <table>
     <tr><th>부품</th><th>버전</th><th>상태</th></tr>
     <tr><td><a href="https://github.com/jogakbo/brainforge-mcp">brainforge-mcp</a></td><td>0.2.1</td><td>공개, <a href="https://pypi.org/project/brainforge-mcp/">PyPI</a></td></tr>
-    <tr><td><a href="https://github.com/jogakbo/jogakbo-studio">조각보 스튜디오</a></td><td>0.1.7</td><td>공개, <a href="https://github.com/jogakbo/jogakbo-studio/releases/latest">설치판</a></td></tr>
+    <tr><td><a href="https://github.com/jogakbo/jogakbo-studio">조각보 스튜디오</a></td><td>0.1.8</td><td>공개, <a href="https://github.com/jogakbo/jogakbo-studio/releases/latest">설치판</a></td></tr>
     <tr><td>보보, 지식 위키</td><td>—</td><td>기본 보보와 지식베이스는 스튜디오에 포함. 메신저 비서와 만드는 사람의 논문 위키는 개인용으로 다듬는 중</td></tr>
     <tr><td>연구 1호 (한국어 토큰 비용)</td><td>초안 v1</td><td>저자 검토 후 공개 예정</td></tr>
   </table>
 
   <h2 id="log">지난 소식</h2>
   <ol class="timeline">
+    <li><time datetime="2026-12-15">2026-12-15</time><h3>조각보 스튜디오 0.1.8: 근거와 맞춰 보는 보보 <span class="label release">릴리스</span></h3>
+      <ul>
+        <li>기본 보보의 답 속 인용과 수치, "없다"는 말을 엔진이 위키 근거와 맞춰 봅니다. 근거에 없는 말이나 잘못 붙은 출처는 고치거나 빼고, 확인하지 못한 것은 표시합니다. <a href="/research/truthful/">측정 노트</a></li>
+        <li>자료 넣기에 「링크」 탭이 생겼습니다. 웹 주소나 영상 주소를 넣으면 읽어서 위키 자료로 정리합니다. 영상 받아쓰기 도구는 기본 설치에 들어 있지 않고, 없으면 그 자료에 '못 읽음'과 사유를 남깁니다.</li>
+        <li>모델이 답하지 않으면 오래 기다리지 않고 바로 알리고, 「다시」나 「다른 모델로」를 고를 수 있습니다. 목록에서 사라진 모델도 알려 주며, 몰래 다른 모델로 바꾸지 않습니다.</li>
+        <li>Claude 플랜은 공개판에서 뺐습니다. 예전에 골라 둔 부서는 설정을 그대로 두고, 그 자리의 호출은 멈춘 채 알려 줍니다. ChatGPT 플랜은 미리보기입니다.</li>
+        <li>화면과 문서의 '가벼운 보보'를 '기본 보보'로 통일했습니다. <a href="https://github.com/jogakbo/jogakbo-studio/releases/tag/v0.1.8">릴리스 노트</a></li>
+      </ul></li>
     <li><time datetime="2026-12-10">2026-12-10</time><h3>조각보 스튜디오 0.1.7: 처음 쓰는 분을 위한 길잡이 <span class="label release">릴리스</span></h3>
       <ul>
         <li>처음 켜면 다섯 단계 설정이 안내합니다. 무료 키를 받을 수 있는 세 곳을 알려 주고, 통합 키를 넣으면 연결되는지 바로 확인합니다. <a href="/guide/free-keys/">무료 클라우드 키 받기</a></li>
