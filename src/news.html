@@ -8,14 +8,35 @@
   <h2 id="versions">지금 버전</h2>
   <table>
     <tr><th>부품</th><th>버전</th><th>상태</th></tr>
-    <tr><td><a href="https://github.com/jogakbo/brainforge-mcp">brainforge-mcp</a></td><td>0.2.1</td><td>공개, <a href="https://pypi.org/project/brainforge-mcp/">PyPI</a></td></tr>
-    <tr><td><a href="https://github.com/jogakbo/jogakbo-studio">조각보 스튜디오</a></td><td>0.1.8</td><td>공개, <a href="https://github.com/jogakbo/jogakbo-studio/releases/latest">설치판</a></td></tr>
+    <tr><td><a href="https://github.com/jogakbo/brainforge-mcp">brainforge-mcp</a></td><td>0.3.2</td><td>공개, <a href="https://pypi.org/project/brainforge-mcp/">PyPI</a></td></tr>
+    <tr><td><a href="https://github.com/jogakbo/jogakbo-studio">조각보 스튜디오</a></td><td>0.1.11</td><td>공개, <a href="https://github.com/jogakbo/jogakbo-studio/releases/latest">설치판</a></td></tr>
     <tr><td>보보, 지식 위키</td><td>—</td><td>기본 보보와 지식베이스는 스튜디오에 포함. 메신저 비서와 만드는 사람의 논문 위키는 개인용으로 다듬는 중</td></tr>
     <tr><td>연구 1호 (한국어 토큰 비용)</td><td>초안 v1</td><td>저자 검토 후 공개 예정</td></tr>
   </table>
 
   <h2 id="log">지난 소식</h2>
   <ol class="timeline">
+    <li><time datetime="2026-12-25">2026-12-25</time><h3>조각보 스튜디오 0.1.11: 관계없는 자료를 붙이지 않는 검색 <span class="label release">릴리스</span></h3>
+      <ul>
+        <li>위키에 없는 이야기를 물으면 관계없는 자료를 근거로 붙이지 않습니다. 뜻으로 찾을 준비를 못 했으면 못 했다고 적습니다.</li>
+        <li>위키 문서 본문이 PC마다 다른 글꼴로 보일 수 있던 것을 고쳤습니다.</li>
+        <li>소스에서 직접 설치할 때는 Node.js 20.19 이상 또는 22.12 이상이 필요합니다. 설치판은 해당하지 않습니다. <a href="https://github.com/jogakbo/jogakbo-studio/releases/tag/v0.1.11">릴리스 노트</a></li>
+      </ul></li>
+    <li><time datetime="2026-12-23">2026-12-23</time><h3>조각보 스튜디오 0.1.10: Windows에서 빨라진 검색 <span class="label release">릴리스</span></h3>
+      <ul>
+        <li>Windows에서 Ollama에 연결할 때마다 2초쯤 기다리던 것을 고쳤습니다. 우리 PC에서 위키 검색 한 번이 2.2초에서 0.11초로 줄었습니다.</li>
+        <li>본문 검색이 맞는 문서를 일부만 보여 주던 것을 고쳤습니다. <a href="https://github.com/jogakbo/jogakbo-studio/releases/tag/v0.1.10">릴리스 노트</a></li>
+      </ul></li>
+    <li><time datetime="2026-12-22">2026-12-22</time><h3>조각보 스튜디오 0.1.9: 보안 수정, 업데이트를 권합니다 <span class="label release">릴리스</span></h3>
+      <ul>
+        <li>0.1.8까지는 조각보를 켜 둔 채 다른 웹사이트를 열면, 그 사이트가 내 PC의 조각보를 부를 수 있었습니다. 이제 다른 사이트에서 온 요청을 막습니다. 0.1.8 이하를 쓰신다면 새 판으로 올려 주세요.</li>
+        <li>Obsidian 같은 노트 앱의 폴더를 지식베이스로 가져올 수 있습니다. 넣기 전에 미리 보고, 넣은 뒤에도 되돌릴 수 있습니다.</li>
+        <li>답에 나온 수치와 이름을 근거 문서와 맞춰 보고, 근거를 찾지 못한 문장에는 그렇다고 적습니다. <a href="https://github.com/jogakbo/jogakbo-studio/releases/tag/v0.1.9">릴리스 노트</a></li>
+      </ul></li>
+    <li><time datetime="2026-12-16">2026-12-16</time><h3>brainforge-mcp 0.3: 답과 근거 줄을 기계로 맞춰 보기 <span class="label release">릴리스</span></h3>
+      <ul>
+        <li>답 속 숫자와 이름이 읽은 문서에 있는지 보는 <code>verify_answer</code>, 문서를 원문과 맞춰 보는 <code>check_page</code>가 생겼습니다. 둘 다 모델을 부르지 않습니다. <a href="https://pypi.org/project/brainforge-mcp/">PyPI</a></li>
+      </ul></li>
     <li><time datetime="2026-12-15">2026-12-15</time><h3>조각보 스튜디오 0.1.8: 근거와 맞춰 보는 보보 <span class="label release">릴리스</span></h3>
       <ul>
         <li>기본 보보의 답 속 인용과 수치, "없다"는 말을 엔진이 위키 근거와 맞춰 봅니다. 근거에 없는 말이나 잘못 붙은 출처는 고치거나 빼고, 확인하지 못한 것은 표시합니다. <a href="/research/truthful/">측정 노트</a></li>
